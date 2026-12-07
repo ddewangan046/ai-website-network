@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aiwn-nightledger.pages.dev/sitemap.xml
+Sitemap: https://usa-stories.pages.dev/sitemap.xml

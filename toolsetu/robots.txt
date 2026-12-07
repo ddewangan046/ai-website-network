@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aiwn-toolsetu.pages.dev/sitemap.xml
+Sitemap: https://india-ai-tools.pages.dev/sitemap.xml

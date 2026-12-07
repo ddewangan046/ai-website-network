@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aiwn-kathavault.pages.dev/sitemap.xml
+Sitemap: https://india-stories.pages.dev/sitemap.xml
