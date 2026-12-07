@@ -18,35 +18,56 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "\"\u092d\u093e\u0930\u0924 \u0915\u0947 \u091b\u093e\u0924\u094d\u0930\u094b\u0902 \u0915\u0947 \u0932\u093f\u090f \u092e\u0941\u092b\u093c\u094d\u0924 AI \u091f\u0942\u0932 \u2014 \u0938\u091a \u092e\u0947\u0902 \u0915\u093e\u092e \u0915\u0930\u0928\u0947 \u0935\u093e\u0932\u0940 \u0938\u0942\u091a\u0940\"", "datePublished": "2026-12-07", "inLanguage": "hi", "image": "https://aiwn-toolsetu.pages.dev/img/free-ai-tools-students-hi.jpg", "author": {"@type": "Organization", "name": "ToolSetu"}, "publisher": {"@type": "Organization", "name": "ToolSetu"}}</script>
 <style>
 :root{--navy:#052e2b;--accent:#2dd4bf;--accent2:#ffb020;--ink:#18213a;--muted:#68728a;--paper:#f5f6ff;--white:#fff;--line:#e4e7f2;--shadow:0 8px 24px rgba(16,23,47,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink)}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1220px,calc(100% - 32px));margin:auto}
-.ticker{background:#0b1022;color:#fff;font-size:13px;padding:9px 0}.ticker .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.ticker strong{color:var(--accent)}
-header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 5px 18px rgba(0,0,0,.18)}
-.nav{min-height:76px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:8px 0}
-.brand{display:flex;align-items:center;gap:10px}
-.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;color:#10131c;flex:none}
-.brand b{font-size:25px;letter-spacing:-.5px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink)}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(1220px,calc(100% - 32px));margin:auto}
+.ticker{background:#0b1022;color:#fff;font-size:13px;padding:9px 0}.ticker .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.ticker strong{color:var(--accent)}
+.ticker-right{display:flex;align-items:center;gap:12px}
+.socials{display:inline-flex;gap:6px;align-items:center}
+.socials a{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:800;text-decoration:none}
+.socials .yt{background:#e62117}.socials .pin{background:#e60023}.socials .x{background:#111}.socials .fb{background:#1877f2}.socials .ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366)}.socials .tg{background:#229ed9}
+.langswitch{font-size:13px}.langswitch a{color:#c9d2e8;padding:4px 8px;border-radius:14px}.langswitch a.on{background:var(--accent);color:#10131c;font-weight:800}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 18px rgba(0,0,0,.18)}
+.nav{min-height:76px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.logo{width:46px;height:46px;flex:none;display:flex;align-items:center;justify-content:center}
+.brand b{font-size:26px;letter-spacing:-.5px;line-height:1}
 .brand b span{color:var(--accent)}
-.brand small{display:block;font-size:11.5px;color:#c9d2e8;margin-top:-2px;font-weight:400}
-.links{display:flex;align-items:center;gap:20px;margin-left:auto}
-.links a{font-size:14px;font-weight:700;color:#f2f4ff}
-.links a:hover{color:var(--accent)}
+.brand small{display:block;font-size:11.5px;color:#c9d2e8;margin-top:3px;font-weight:400}
+.links{display:flex;align-items:center;gap:6px;margin-left:auto}
+.links>a,.links .hasdrop>button{color:#f2f4ff;text-decoration:none;font-size:14px;font-weight:700;padding:9px 13px;border-radius:9px;background:none;border:0;cursor:pointer}
+.links>a:hover,.links .hasdrop>button:hover{color:var(--accent)}
+.links>a.active{background:var(--accent);color:#10131c}
+.hasdrop{position:relative}
+.hasdrop .drop{display:none;position:absolute;top:calc(100% + 6px);left:0;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px rgba(16,23,47,.18);padding:8px;z-index:30}
+.hasdrop:hover .drop,.hasdrop:focus-within .drop{display:block}
+.hasdrop .drop a{display:block;color:var(--ink);padding:9px 11px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none}
+.hasdrop .drop a:hover{background:var(--paper);color:var(--accent2)}
 .search{display:flex;min-width:210px}
 .search input{width:100%;min-width:0;padding:11px 12px;border:0;border-radius:9px 0 0 9px;outline:none;background:#fff;color:#18213a}
 .search button{border:0;background:var(--accent);color:#10131c;font-weight:800;padding:11px 15px;border-radius:0 9px 9px 0;cursor:pointer}
 .subscribe{border:0;border-radius:9px;background:var(--accent);color:#10131c;padding:12px 16px;font-weight:800;white-space:nowrap;cursor:pointer}
-.subscribe:hover{filter:brightness(1.08)}
-.menu{display:none;background:none;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:8px 11px;cursor:pointer}
-.langswitch{font-size:13px}
-.langswitch a{color:#c9d2e8;text-decoration:none;padding:5px 9px;border-radius:14px}
-.langswitch a.on{background:var(--accent);color:#10131c;font-weight:800}
-.hero{margin:18px 0 14px;min-height:300px;border-radius:17px;overflow:hidden;position:relative;color:#fff;display:flex;align-items:center;padding:clamp(24px,5vw,58px);box-shadow:var(--shadow);background-size:cover;background-position:center}
-.hero-copy{max-width:580px;position:relative;z-index:2}
+.subscribe:hover{filter:brightness(1.07)}
+.menu{display:none;background:none;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:8px;padding:8px 11px;cursor:pointer;margin-left:auto}
+.hero-wrap{display:grid;grid-template-columns:minmax(0,1fr) 322px;gap:14px;margin:18px 0 6px}
+.hero{position:relative;border-radius:17px;overflow:hidden;background:#0b1022;box-shadow:var(--shadow);min-height:348px}
+.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .7s ease;display:flex;align-items:center;padding:clamp(24px,5vw,54px);pointer-events:none}
+.hero-slide.active{opacity:1;pointer-events:auto}
+.hero-slide:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,8,20,.90) 0%,rgba(4,8,20,.68) 46%,rgba(4,8,20,.14) 100%)}
+.hero-copy{max-width:560px;position:relative;z-index:2;color:#fff}
 .eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
-.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:10px 0}
+.hero h1{font-size:clamp(32px,4.6vw,54px);line-height:1.05;margin:10px 0;color:#fff}
 .hero h1 span{color:var(--accent)}
-.hero p{font-size:17px;line-height:1.6;color:#e8ecf8;max-width:500px}
-.primary{border:0;background:var(--accent);color:#10131c;font-weight:800;padding:14px 20px;border-radius:9px;display:inline-block;margin-top:8px;cursor:pointer}
-.primary:hover{filter:brightness(1.08)}
+.hero p{font-size:16.5px;line-height:1.6;color:#e5e9f7;max-width:500px;margin:0 0 6px}
+.hero .primary{border:0;background:var(--accent);color:#10131c;font-weight:800;padding:14px 20px;border-radius:9px;display:inline-block;margin-top:10px}
+.hero .primary:hover{filter:brightness(1.08)}
+.hero-dots{position:absolute;left:clamp(24px,5vw,54px);bottom:18px;z-index:3;display:flex;gap:7px}
+.hero-dots button{width:11px;height:11px;border-radius:50%;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0}
+.hero-dots button.active{background:var(--accent);width:26px;border-radius:8px}
+.hero-side{display:flex;flex-direction:column;gap:12px}
+.mini-card{display:flex;gap:12px;background:#121a30;color:#fff;border-radius:13px;padding:9px;text-decoration:none;align-items:center;border:1px solid #26304d;flex:1}
+.mini-card:hover{border-color:var(--accent)}
+.mini-card img{width:104px;height:78px;object-fit:cover;border-radius:9px;flex:none}
+.mini-card b{font-size:14.5px;line-height:1.35;display:block}
+.mini-card .rm{color:var(--accent);font-size:12.5px;font-weight:800}
 .trendbar{display:flex;align-items:center;gap:9px;overflow:auto;padding:10px 0 15px;scrollbar-width:thin}
 .trendbar strong{background:#e91f35;color:#fff;border-radius:30px;padding:9px 15px;white-space:nowrap}
 .chip{border:0;background:#e8e9f8;color:#252b48;padding:9px 15px;border-radius:30px;white-space:nowrap;cursor:pointer;font-weight:700}
@@ -58,35 +79,42 @@ header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-sh
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
 .article{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
 .article:hover{border-color:var(--accent)}
-.thumb{height:155px;background-color:#d9deef;background-size:cover;background-position:center;position:relative}
+.thumb{height:168px;background-color:#d9deef;background-size:cover;background-position:center;position:relative;display:block}
 .tag{position:absolute;left:11px;bottom:10px;color:#fff;background:var(--accent2);padding:6px 11px;border-radius:30px;font-size:12px;font-weight:800}
 .article-body{padding:14px;display:flex;flex-direction:column;flex:1}
-.article h3{font-size:18px;line-height:1.25;margin:0 0 8px}
-.article p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 14px}
-.meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#79819a;font-size:12px}
-.read{color:var(--accent2);font-weight:800;white-space:nowrap}
+.article h3{font-size:18px;line-height:1.3;margin:0 0 8px}
+.article h3 a:hover{color:var(--accent2)}
+.article p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#79819a;font-size:12px;border-top:1px solid var(--line);padding-top:10px}
+.read{color:#fff;background:var(--accent2);font-weight:800;padding:7px 13px;border-radius:8px;white-space:nowrap;font-size:12px}
+.read:hover{filter:brightness(1.12)}
 .side{display:flex;flex-direction:column;gap:16px;position:sticky;top:96px}
 .panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:var(--shadow)}
 .panel h3{margin:0 0 9px;font-size:19px}
 .panel p{color:var(--muted);font-size:14px;line-height:1.5}
-.newsletter input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;margin:7px 0;color:#18213a;background:#fff}
-.newsletter button{width:100%;padding:12px;border:0;border-radius:8px;background:var(--accent2);color:#fff;font-weight:800;cursor:pointer}
-.newsletter small{display:block;margin-top:8px;color:var(--accent2);font-weight:700}
+.newsletter-form input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;margin:7px 0;color:#18213a;background:#fff}
+.newsletter-form button{width:100%;padding:12px;border:0;border-radius:8px;background:var(--accent2);color:#fff;font-weight:800;cursor:pointer}
+.newsletter-form small{display:block;margin-top:8px;color:var(--accent2);font-weight:700}
 .popular{display:flex;gap:10px;align-items:center;margin:12px 0}
 .popular img{width:58px;height:48px;object-fit:cover;border-radius:7px;flex:none}
+.popular .rank{width:24px;height:24px;border-radius:50%;background:var(--accent);color:#10131c;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
 .popular b{font-size:13px;line-height:1.3}
 .popular small{display:block;color:var(--muted);margin-top:3px}
 .features{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 6px}
 .feature{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;text-align:center;font-weight:750;font-size:13px}
 .feature span{display:block;font-size:25px;margin-bottom:5px}
 .empty{grid-column:1/-1;background:#fff;border-radius:12px;padding:30px;text-align:center;color:var(--muted)}
-article.spec{max-width:760px;margin:0 auto}
+article.spec{max-width:780px;margin:0 auto}
 article.spec h1{font-size:2.15rem;line-height:1.18;margin:.45em 0 .3em}
 .cover{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);margin:20px 0 14px;display:block}
 .ameta{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+.ameta .catchip{background:var(--accent2);color:#fff;border-radius:20px;padding:3px 11px;font-weight:700;margin-right:8px}
 article.spec p{font-size:1.07rem;line-height:1.75;margin:0 0 1.05em}
 article.spec h2{margin-top:1.5em;color:var(--navy)}
 article.spec a{color:var(--accent2);font-weight:700}
+.crumbs{font-size:.88rem;color:var(--muted);margin-top:18px;font-family:sans-serif}
+.crumbs a{color:var(--muted);font-weight:600}
+.crumbs a:hover{color:var(--accent2)}
 .contactform{max-width:560px;margin:14px 0 8px}
 .contactform label{font-weight:700;display:block;margin-top:10px}
 .contactform input,.contactform textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;margin:6px 0 4px;background:#fff;color:#18213a;font:inherit}
@@ -97,27 +125,32 @@ article.spec a{color:var(--accent2);font-weight:700}
 .share a:hover{border-color:var(--accent2);color:var(--accent2)}
 .related h2{font-size:1.35rem;border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
 footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
-.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:25px}
+.footgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr;gap:25px}
 .footgrid h3{margin:0 0 10px}
 .footgrid p,.footgrid a{color:#cbd2e7;font-size:13px;line-height:1.9}
 .footlinks{display:flex;gap:6px 14px;flex-wrap:wrap}
 .footlinks a:hover{color:var(--accent)}
+.foot-news form{display:flex;gap:0;margin-top:8px}
+.foot-news input{flex:1;min-width:0;padding:11px;border:0;border-radius:8px 0 0 8px;color:#18213a;background:#fff}
+.foot-news button{border:0;background:var(--accent);color:#10131c;font-weight:800;padding:11px 15px;border-radius:0 8px 8px 0;cursor:pointer}
+.foot-news small{display:block;margin-top:7px;color:var(--accent);font-weight:700}
 .copyright{border-top:1px solid rgba(255,255,255,.2);margin-top:20px;padding-top:15px;color:#cbd2e7;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:980px){.links{gap:12px}.search{min-width:170px}.content-grid{grid-template-columns:1fr}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:static}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:700px){.ticker .wrap{font-size:11px}.nav{min-height:66px;gap:10px}.brand b{font-size:21px}.logo{width:38px;height:38px;font-size:17px}.menu{display:block;margin-left:auto}.links{display:none;order:5;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0;gap:4px}.links.open{display:flex}.search{order:4;width:100%;flex:1}.subscribe{display:none}.langswitch{order:3}.hero{min-height:320px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.thumb{height:190px}.side{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr}.section-head h2{font-size:21px}article.spec h1{font-size:1.65rem}}
+@media(max-width:1020px){.hero-wrap{grid-template-columns:1fr}.hero-side{flex-direction:row}.mini-card{flex:1;min-width:0}}
+@media(max-width:980px){.links{gap:4px}.search{min-width:170px}.content-grid{grid-template-columns:1fr}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:static}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ticker .wrap{font-size:11px}.nav{min-height:66px;gap:10px}.brand b{font-size:21px}.logo{width:38px;height:38px}.menu{display:block;margin-left:auto}.links{display:none;order:5;width:100%;flex-direction:column;align-items:flex-start;padding:10px 0;gap:2px}.links.open{display:flex}.hasdrop .drop{position:static;box-shadow:none;border:0;background:transparent;padding:0 0 0 14px}.hasdrop .drop a{color:#dbe2f2}.search{order:4;width:100%;flex:1}.subscribe{display:none}.langswitch{order:3}.hero{min-height:320px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.thumb{height:190px}.side{grid-template-columns:1fr}.hero-side{flex-direction:column}.features{grid-template-columns:repeat(2,1fr)}.footgrid{grid-template-columns:1fr}.section-head h2{font-size:21px}article.spec h1{font-size:1.65rem}}
 </style>
 </head>
 <body>
-<div class="ticker"><div class="wrap"><span>🔥 <strong>Trending:</strong> accenture ceo &nbsp;•&nbsp; Nidal Hasan &nbsp;•&nbsp; LLM UI smells and how to avoid them</span><span class="langswitch"><a href="../index.html">EN</a><a href="../hi/index.html" class="on">हिंदी</a></span></div></div>
+<div class="ticker"><div class="wrap"><span>🔥 <strong>Trending:</strong> accenture ceo &nbsp;•&nbsp; Nidal Hasan &nbsp;•&nbsp; LLM UI smells and how to avoid them</span><span class="ticker-right"><span id="todayDate"></span><span class="langswitch"><a href="../index.html">EN</a><a href="../hi/index.html" class="on">हिंदी</a></span><span class="socials"><a class="yt" href="https://www.youtube.com/results?search_query=ToolSetu" target="_blank" rel="noopener" aria-label="Search on YouTube" title="Search on YouTube">▶</a><a class="pin" href="https://www.pinterest.com/search/pins/?q=ToolSetu" target="_blank" rel="noopener" aria-label="Search on Pinterest" title="Search on Pinterest">P</a><a class="x" href="https://x.com/search?q=ToolSetu" target="_blank" rel="noopener" aria-label="Search on X" title="Search on X">X</a><a class="fb" href="https://www.facebook.com/search/top?q=ToolSetu" target="_blank" rel="noopener" aria-label="Search on Facebook" title="Search on Facebook">f</a><a class="ig" href="https://www.instagram.com/explore/search/keyword/?q=ToolSetu" target="_blank" rel="noopener" aria-label="Search on Instagram" title="Search on Instagram">◎</a><a class="tg" href="https://t.me/share/url?url=https%3A//aiwn-toolsetu.pages.dev/&text=ToolSetu" target="_blank" rel="noopener" aria-label="Share on Telegram" title="Share on Telegram">✈</a></span></span></div></div>
 <header><div class="wrap nav">
-  <a class="brand" href="../index.html"><span class="logo">T</span><span><b>ToolSetu</b><small>Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.</small></span></a>
+  <a class="brand" href="../index.html"><span class="logo"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 38V17c6-4 12-4 18 1 6-5 12-5 18-1v21c-6-4-12-4-18 1-6-5-12-4-18-1Z" fill="#fff" opacity=".92"/><path d="M24 18v21" stroke="#052e2b" stroke-width="2.4"/><path d="M24 5l1.7 3.6 3.9.5-2.8 2.7.7 3.9-3.5-1.9-3.5 1.9.7-3.9-2.8-2.7 3.9-.5L24 5Z" fill="#2dd4bf"/></svg></span><span><b>ToolSetu</b><small>Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.</small></span></a>
+  <nav class="links" id="navLinks"><a class="active" href="../index.html">⌂ Home</a><div class="hasdrop"><a href="../search.html?q=ai%20tools">AI Tools <span aria-hidden="true">▾</span></a><div class="drop"><a href="../search.html?q=free%20ai%20tools">Free Tools</a><a href="../search.html?q=open%20source">Open Source</a></div></div><div class="hasdrop"><a href="../search.html?q=github">GitHub <span aria-hidden="true">▾</span></a><div class="drop"><a href="../search.html?q=github%20repository">Repositories</a><a href="../search.html?q=github%20trending">Trending</a></div></div><div class="hasdrop"><a href="../search.html?q=tutorial">Tutorials <span aria-hidden="true">▾</span></a><div class="drop"><a href="../search.html?q=step%20by%20step%20guide">Guides</a></div></div><a href="../search.html">Search</a><div class="hasdrop"><button type="button">More ▾</button><div class="drop"><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy Policy</a><a href="../editorial-policy.html">Editorial Policy</a></div></div></nav>
   <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
-  <nav class="links" id="navLinks"><a href="../index.html">Home</a><a href="../category.html">Ai Tools Github</a><a href="../search.html">Search</a><a href="../about.html">About</a></nav>
   <form class="search" id="searchForm" action="../search.html" method="get"><input id="searchInput" name="q" type="search" placeholder="Search articles..." aria-label="Search articles"><button aria-label="Search" type="submit">⌕</button></form>
   <button class="subscribe" id="subscribeBtn" type="button">🔔 Subscribe</button>
 </div></header>
 <main class="wrap">
-<article class="spec"><img class="cover" src="../img/free-ai-tools-students-hi.jpg" alt="&quot;भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची&quot;"><h1>&quot;भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची&quot;</h1><p class="ameta">2026-12-07 · HI · 1 min read</p><p>भारत के किसी भी छात्र के लिए असली सवाल यह नहीं होता कि कौन-सा AI टूल सबसे अच्छा है — असली सवाल यह होता है: क्या यह मुफ़्त है, क्या यह मेरे फ़ोन पर चलेगा, और क्या इससे नंबर बढ़ेंगे? यह गाइड ठीक इन्हीं सवालों का जवाब देती है।</p>
+<nav class="crumbs"><a href="../index.html">Home</a> / <a href="../category.html">AI टूल</a> / <span>&quot;भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली</span></nav><article class="spec"><img class="cover" src="../img/free-ai-tools-students-hi.jpg" alt="&quot;भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची&quot;"><h1>&quot;भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची&quot;</h1><p class="ameta"><span class="catchip">AI टूल</span>2026-12-07 · HI · 1 min read</p><p>भारत के किसी भी छात्र के लिए असली सवाल यह नहीं होता कि कौन-सा AI टूल सबसे अच्छा है — असली सवाल यह होता है: क्या यह मुफ़्त है, क्या यह मेरे फ़ोन पर चलेगा, और क्या इससे नंबर बढ़ेंगे? यह गाइड ठीक इन्हीं सवालों का जवाब देती है।</p>
 <h2>समझने के लिए: Perplexity और Gemini</h2>
 <p>जब किताब का कोई पैराग्राफ़ समझ न आए, तो Perplexity काम आता है क्योंकि यह जवाब के साथ स्रोत भी देता है, जिन्हें खोलकर आप खुद देख सकते हैं। Google Gemini सरल अंग्रेज़ी में स्टेप-बाय-स्टेप समझाता है — और कहने पर वही विषय हिंदी में भी समझा सकता है। एक उपयोगी तरकीब: लिखिए &quot;कक्षा 10 के छात्र की तरह समझाओ, एक असली उदाहरण के साथ&quot; — जवाब की गुणवत्ता तुरंत सुधर जाती है।</p>
 <h2>नोट्स और सारांश के लिए: Copilot</h2>
@@ -128,20 +161,34 @@ footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
 <li><strong>संरचना माँगो।</strong> &quot;जवाब 5 बुलेट पॉइंट में दो, फिर एक उदाहरण&quot; — पैराग्राफ़ से हमेशा बेहतर।</li>
 <li><strong>एक तथ्य ज़रूर जाँचो।</strong> AI आत्मविश्वास के साथ ग़लत भी हो सकता है। जवाब की बजाय स्रोत खोलकर देखो।</li>
 </ul>
-<p>पहले एक टूल चुनो, एक हफ़्ते तक रोज़ उसे एक विषय के लिए इस्तेमाल करो, फिर दूसरा जोड़ो। दस मिनट का केंद्रित अभ्यास, दस खुले टैब से बेहतर है।</p><div class="share"><span>Share:</span><a href="https://wa.me/?text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22%20https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html" target="_blank" rel="noopener">WhatsApp</a><a href="https://twitter.com/intent/tweet?text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22&url=https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html" target="_blank" rel="noopener">X</a><a href="https://t.me/share/url?url=https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html&text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22" target="_blank" rel="noopener">Telegram</a></div></article><section class="related"><h2>More from ToolSetu</h2><div class="cards"><article class="article" data-category="ai-tools"><a href="../free-ai-tools-students.html"><div class="thumb" style="background-image:url('../img/free-ai-tools-students.jpg')"><span class="tag">AI Tools</span></div></a><div class="article-body"><h3><a href="../free-ai-tools-students.html">&quot;Free AI Tools Indian Students Can Actually Use Without Paying&quot;</a></h3><p>&quot;A practical, honest list of free AI tools for study, notes, revision and projects — what is genuinely free, and where the limits </p><div class="meta"><span>1 min read</span><a class="read" href="../free-ai-tools-students.html">Read →</a></div></div></article></div></section>
+<p>पहले एक टूल चुनो, एक हफ़्ते तक रोज़ उसे एक विषय के लिए इस्तेमाल करो, फिर दूसरा जोड़ो। दस मिनट का केंद्रित अभ्यास, दस खुले टैब से बेहतर है।</p><div class="share"><span>Share:</span><a href="https://wa.me/?text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22%20https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html" target="_blank" rel="noopener">WhatsApp</a><a href="https://twitter.com/intent/tweet?text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22&url=https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html" target="_blank" rel="noopener">X</a><a href="https://t.me/share/url?url=https%3A%2F%2Faiwn-toolsetu.pages.dev%2Fhi%2Ffree-ai-tools-students.html&text=%22%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%20%E0%A4%95%E0%A5%87%20%E0%A4%9B%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20AI%20%E0%A4%9F%E0%A5%82%E0%A4%B2%20%E2%80%94%20%E0%A4%B8%E0%A4%9A%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%95%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%20%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80%20%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A5%80%22" target="_blank" rel="noopener">Telegram</a></div></article><section class="related"><h2>More from ToolSetu</h2><div class="cards"><article class="article" data-category="ai-tools"><a class="thumb" href="../free-ai-tools-students.html" style="background-image:url('../img/free-ai-tools-students.jpg')" aria-label="&quot;Free AI Tools Indian Students Can Actually Use Without Paying&quot;"><span class="tag">AI Tools</span></a><div class="article-body"><h3><a href="../free-ai-tools-students.html">&quot;Free AI Tools Indian Students Can Actually Use Without Paying&quot;</a></h3><p>&quot;A practical, honest list of free AI tools for study, notes, revision and projects — what is genuinely free, and where the limits are.&quot;</p><div class="meta"><span>📅 2026-12-07 · 1 min read</span><a class="read" href="../free-ai-tools-students.html">Read More →</a></div></div></article></div></section>
 </main>
 <footer><div class="wrap"><div class="footgrid">
 <div><h3>ToolSetu</h3><p>Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.<br>Original content, made carefully for our readers.</p></div>
 <div><h3>Quick links</h3><div class="footlinks"><a href="../index.html">Home</a><a href="../category.html">Ai Tools Github</a><a href="../search.html">Search</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div></div>
 <div><h3>Information</h3><div class="footlinks"><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Use</a><a href="../disclaimer.html">Disclaimer</a><a href="../editorial-policy.html">Editorial Policy</a></div><p>More from our network: <a href="https://aiwn-nightledger.pages.dev/">Night Ledger</a> · <a href="https://aiwn-toolforge.pages.dev/">ToolForge</a> · <a href="https://aiwn-marketledger.pages.dev/">Market Ledger</a> · <a href="https://aiwn-kathavault.pages.dev/">KathaVault</a> · <a href="https://aiwn-bazaarsetu.pages.dev/">BazaarSetu</a></p></div>
-</div><div class="copyright"><span>© 2026 ToolSetu. All rights reserved.</span><span>Made for curious readers everywhere.</span></div></div></footer>
+<div class="foot-news"><h3>Stay Connected</h3><p>Get updates on new stories and tools!</p><form class="newsletter-form" id="footForm"><input type="email" name="email" placeholder="Your email..." aria-label="Email address"><button type="submit">Subscribe</button><small class="form-message" aria-live="polite"></small></form></div>
+</div>
+<div class="copyright"><span>© 2026 ToolSetu. All rights reserved.</span><span>Made with care for curious readers everywhere.</span></div></div></footer>
 <script>
 (function(){
-  var yearEl=document.getElementById('yearNow'); if(yearEl) yearEl.textContent=new Date().getFullYear();
+  var dEl=document.getElementById('todayDate');
+  if(dEl){ try{ dEl.textContent=new Date().toLocaleDateString('en-IN',{weekday:'short',month:'short',day:'numeric',year:'numeric'}); }catch(e){ dEl.textContent=new Date().toDateString(); } }
   var menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
   if(menuBtn&&navLinks) menuBtn.addEventListener('click',function(){navLinks.classList.toggle('open');});
   var subBtn=document.getElementById('subscribeBtn');
-  if(subBtn) subBtn.addEventListener('click',function(){var e=document.getElementById('email'); if(e){e.focus(); e.scrollIntoView({behavior:'smooth',block:'center'});}});
+  if(subBtn) subBtn.addEventListener('click',function(){var e=document.getElementById('email'); if(e){e.focus(); e.scrollIntoView({behavior:'smooth',block:'center'});} else {var f=document.querySelector('.newsletter-form input'); if(f){f.focus(); f.scrollIntoView({behavior:'smooth',block:'center'});}}});
+  // Hero slideshow (agar slides hain to)
+  var slides=[].slice.call(document.querySelectorAll('.hero-slide')), dots=[].slice.call(document.querySelectorAll('.hero-dot')), cur=0, timer=null;
+  function showSlide(i){ if(!slides.length) return; cur=(i+slides.length)%slides.length; slides.forEach(function(s,j){s.classList.toggle('active',j===cur);}); dots.forEach(function(dt,j){dt.classList.toggle('active',j===cur);}); }
+  if(slides.length>1){
+    dots.forEach(function(dt,j){ dt.addEventListener('click',function(){ showSlide(j); restartHero(); }); });
+    var restartHero=function(){ clearInterval(timer); timer=setInterval(function(){showSlide(cur+1);},5500); };
+    restartHero();
+    var heroBox=document.getElementById('heroBox');
+    if(heroBox){ heroBox.addEventListener('mouseenter',function(){clearInterval(timer);}); heroBox.addEventListener('mouseleave',restartHero); }
+  }
+  // Search + category filter (home grid par)
   var chips=[].slice.call(document.querySelectorAll('.chip')), cards=[].slice.call(document.querySelectorAll('.article')), searchInput=document.getElementById('searchInput'), active='all';
   function filterCards(){
     var q=(searchInput?searchInput.value:'').trim().toLowerCase(), shown=0;
@@ -161,15 +208,17 @@ footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
     if(document.getElementById('articleGrid')){ e.preventDefault(); filterCards(); var s=document.getElementById('stories'); if(s) s.scrollIntoView({behavior:'smooth'}); }
   });
   if(searchInput && document.getElementById('articleGrid')) searchInput.addEventListener('input',filterCards);
-  var nl=document.getElementById('newsletterForm');
-  if(nl) nl.addEventListener('submit',function(e){
-    e.preventDefault();
-    var em=document.getElementById('email'), msg=document.getElementById('formMessage');
-    var val=(em.value||'').trim();
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val)){ if(msg) msg.textContent='Please enter a valid email address.'; em.focus(); return; }
-    try{ var k='subs_'+location.pathname.split('/').filter(Boolean)[0]; var arr=JSON.parse(localStorage.getItem(k)||'[]'); if(arr.indexOf(val)<0) arr.push(val); localStorage.setItem(k,JSON.stringify(arr)); }catch(err){}
-    if(msg) msg.textContent='✓ Saved on this device. Weekly email delivery starts when our newsletter service is connected.';
-    em.value='';
+  // Newsletter forms (sidebar + footer dono)
+  [].slice.call(document.querySelectorAll('.newsletter-form')).forEach(function(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var em=f.querySelector('input[type=email]'), msg=f.querySelector('.form-message')||f.querySelector('small');
+      var val=(em&&em.value||'').trim();
+      if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val)){ if(msg) msg.textContent='Please enter a valid email address.'; if(em) em.focus(); return; }
+      try{ var k='subs_'+location.pathname.split('/').filter(Boolean)[0]; var arr=JSON.parse(localStorage.getItem(k)||'[]'); if(arr.indexOf(val)<0) arr.push(val); localStorage.setItem(k,JSON.stringify(arr)); }catch(err){}
+      if(msg) msg.textContent='✓ Saved on this device. Weekly email delivery starts when our newsletter service is connected.';
+      if(em) em.value='';
+    });
   });
 })();
 </script>
