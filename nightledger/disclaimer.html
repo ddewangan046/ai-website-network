@@ -10,49 +10,81 @@
 <meta property="og:title" content="Disclaimer">
 <meta property="og:description" content="Original suspense stories and comic episodes, new every week.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://ddewangan046.github.io/ai-website-network/nightledger/img/hero.jpg">
+<meta name="theme-color" content="#0d0f14">
 
 <style>
-  :root {{ color-scheme: dark; }}
-  body {{ font-family: Georgia, 'Times New Roman', serif; margin: 0; background: #0d0f14; color: #e8e6df; line-height: 1.65; }}
-  header, main, footer {{ max-width: 760px; margin: 0 auto; padding: 18px 20px; }}
-  header a.brand {{ color: #ffb454; text-decoration: none; font-weight: bold; font-size: 1.25rem; }}
-  header .tag {{ color: #9aa3ad; font-size: .9rem; display: block; margin-top: 2px; }}
-  nav a {{ color: #d7dbe0; margin-right: 14px; text-decoration: none; font-family: sans-serif; font-size: .92rem; }}
-  nav a:hover {{ color: #ffb454; }}
-  h1 {{ font-size: 1.9rem; line-height: 1.25; margin: .6em 0 .3em; }}
-  h2 {{ margin-top: 1.6em; color: #ffb454; }}
-  .meta {{ color: #9aa3ad; font-size: .88rem; font-family: sans-serif; }}
-  a {{ color: #7cc4ff; }}
-  img {{ max-width: 100%; height: auto; }}
-  article p {{ margin: 0 0 1em; }}
-  ul {{ padding-left: 1.3em; }}
-  footer {{ border-top: 1px solid #262b33; color: #9aa3ad; font-size: .88rem; font-family: sans-serif; }}
-  footer a {{ color: #9aa3ad; margin-right: 12px; }}
-  .card {{ border: 1px solid #262b33; border-radius: 10px; padding: 14px 16px; margin: 12px 0; background: #12161d; }}
-  .card a {{ color: #e8e6df; text-decoration: none; font-weight: bold; }}
-  .card a:hover {{ color: #ffb454; }}
+  :root { color-scheme: dark; --accent: #f5a623; --bg: #0d0f14; --panel: #151a22; --line: #262d38; --text: #ece9e0; --muted: #9aa3ad; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.7; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+  header.site { position: sticky; top: 0; z-index: 10; background: rgba(13,15,20,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; gap: 14px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+  .logo { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, var(--accent), #1b2432); display: flex; align-items: center; justify-content: center; font-family: sans-serif; font-weight: 800; font-size: 1.15rem; color: #fff; text-decoration: none; flex: none; }
+  .brandname { color: var(--text); text-decoration: none; font-weight: bold; font-size: 1.3rem; font-family: sans-serif; }
+  .brandname span { color: var(--accent); }
+  nav.main { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; font-family: sans-serif; font-size: .92rem; }
+  nav.main a { color: #d7dbe0; text-decoration: none; padding: 7px 12px; border-radius: 20px; }
+  nav.main a:hover { background: var(--panel); color: var(--accent); }
+  .langswitch { font-family: sans-serif; font-size: .9rem; }
+  .langswitch a { color: var(--muted); text-decoration: none; padding: 4px 8px; }
+  .langswitch a.on { color: #fff; background: var(--accent); border-radius: 14px; }
+  .hero { position: relative; border-radius: 18px; overflow: hidden; margin: 24px 0 8px; border: 1px solid var(--line); }
+  .hero img { width: 100%; height: auto; display: block; }
+  .hero .hood { position: absolute; left: 0; right: 0; bottom: 0; padding: 46px 26px 20px; background: linear-gradient(transparent, rgba(0,0,0,.78)); }
+  .hero h1 { margin: 0; font-size: 2.1rem; line-height: 1.2; color: #fff; }
+  .hero p { margin: 6px 0 0; color: #cfd6de; font-family: sans-serif; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin: 22px 0 36px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: transform .15s ease, border-color .15s ease; }
+  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
+  .card a { text-decoration: none; color: var(--text); display: block; }
+  .card img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; background: #1b2432; }
+  .card .body { padding: 14px 16px 16px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.08rem; line-height: 1.35; }
+  .card p { margin: 0; color: var(--muted); font-size: .92rem; font-family: sans-serif; }
+  .tagchip { display: inline-block; font-family: sans-serif; font-size: .75rem; letter-spacing: .06em; color: #0d0f14; background: var(--accent); border-radius: 12px; padding: 2px 9px; font-weight: bold; margin-bottom: 7px; }
+  article.spec h1 { font-size: 2.2rem; line-height: 1.22; margin: .5em 0 .25em; }
+  .cover { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); margin: 20px 0 6px; display: block; }
+  .meta { color: var(--muted); font-size: .9rem; font-family: sans-serif; margin-bottom: 18px; }
+  article.spec p { margin: 0 0 1.05em; font-size: 1.06rem; }
+  article.spec h2 { margin-top: 1.5em; color: var(--accent); }
+  article.spec a { color: var(--accent); }
+  .related h2 { font-size: 1.3rem; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 30px; }
+  .share { display: flex; gap: 8px; flex-wrap: wrap; margin: 22px 0; font-family: sans-serif; }
+  .share a { border: 1px solid var(--line); color: var(--text); text-decoration: none; padding: 7px 14px; border-radius: 20px; font-size: .9rem; }
+  .share a:hover { border-color: var(--accent); color: var(--accent); }
+  footer.site { border-top: 1px solid var(--line); margin-top: 30px; padding: 26px 0 34px; color: var(--muted); font-family: sans-serif; font-size: .9rem; }
+  footer.site a { color: var(--muted); margin-right: 14px; text-decoration: none; }
+  footer.site a:hover { color: var(--accent); }
+  .network { margin-top: 10px; font-size: .88rem; }
+  .network b { color: var(--text); }
+  @media (max-width: 640px) { .hero h1 { font-size: 1.55rem; } article.spec h1 { font-size: 1.7rem; } }
 </style>
 </head>
 <body>
-<header>
-  <a class="brand" href="./index.html">Night Ledger</a>
-  <span class="tag">Original suspense stories and comic episodes, new every week.</span>
-  <nav>
-    <a href="./index.html">Home</a>
-    <a href="./category.html">Stories Comics Suspense</a>
-    <a href="./search.html">Search</a>
-    <a href="./about.html">About</a>
+<header class="site"><div class="wrap bar">
+  <a class="logo" href="index.html">N</a>
+  <a class="brandname" href="index.html">Night Ledger</a>
+  <span class="langswitch"></span>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="category.html">Stories Comics Suspense</a>
+    <a href="search.html">Search</a>
+    <a href="about.html">About</a>
   </nav>
-</header>
-<main>
+</div></header>
+<main class="wrap">
 <h1>Disclaimer</h1><p>Stories and comics on this site are works of fiction. Any resemblance to real persons or events is coincidental.</p><p>Non-fiction content is for general information and education only, not professional advice.</p><p>External links are provided for reference; we are not responsible for the content of external sites.</p>
 </main>
-<footer>
-  <a href="./privacy.html">Privacy Policy</a>
-  <a href="./editorial-policy.html">Editorial Policy</a>
-  <a href="./contact.html">Contact</a>
-  <a href="./disclaimer.html">Disclaimer</a>
+<footer class="site"><div class="wrap">
+  <div>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="editorial-policy.html">Editorial Policy</a>
+    <a href="contact.html">Contact</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <p class="network"><b>More from our network:</b> <a href="https://ddewangan046.github.io/ai-website-network/toolforge/">ToolForge</a> · <a href="https://ddewangan046.github.io/ai-website-network/marketledger/">Market Ledger</a> · <a href="https://ddewangan046.github.io/ai-website-network/kathavault/">KathaVault</a> · <a href="https://ddewangan046.github.io/ai-website-network/toolsetu/">ToolSetu</a> · <a href="https://ddewangan046.github.io/ai-website-network/bazaarsetu/">BazaarSetu</a></p>
   <p>© 2026 Night Ledger. All stories and articles are original work of this site unless noted otherwise.</p>
-</footer>
+</div></footer>
 </body>
 </html>
