@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search — Market Ledger</title>
+<meta name="description" content="Stocks, indices and money maths explained simply — no hype, no tips.">
+<link rel="canonical" href="https://ddewangan046.github.io/ai-website-network/marketledger/search.html">
+
+<meta property="og:title" content="Search">
+<meta property="og:description" content="Stocks, indices and money maths explained simply — no hype, no tips.">
+<meta property="og:type" content="website">
+
+<style>
+  :root {{ color-scheme: dark; }}
+  body {{ font-family: Georgia, 'Times New Roman', serif; margin: 0; background: #0d0f14; color: #e8e6df; line-height: 1.65; }}
+  header, main, footer {{ max-width: 760px; margin: 0 auto; padding: 18px 20px; }}
+  header a.brand {{ color: #ffb454; text-decoration: none; font-weight: bold; font-size: 1.25rem; }}
+  header .tag {{ color: #9aa3ad; font-size: .9rem; display: block; margin-top: 2px; }}
+  nav a {{ color: #d7dbe0; margin-right: 14px; text-decoration: none; font-family: sans-serif; font-size: .92rem; }}
+  nav a:hover {{ color: #ffb454; }}
+  h1 {{ font-size: 1.9rem; line-height: 1.25; margin: .6em 0 .3em; }}
+  h2 {{ margin-top: 1.6em; color: #ffb454; }}
+  .meta {{ color: #9aa3ad; font-size: .88rem; font-family: sans-serif; }}
+  a {{ color: #7cc4ff; }}
+  img {{ max-width: 100%; height: auto; }}
+  article p {{ margin: 0 0 1em; }}
+  ul {{ padding-left: 1.3em; }}
+  footer {{ border-top: 1px solid #262b33; color: #9aa3ad; font-size: .88rem; font-family: sans-serif; }}
+  footer a {{ color: #9aa3ad; margin-right: 12px; }}
+  .card {{ border: 1px solid #262b33; border-radius: 10px; padding: 14px 16px; margin: 12px 0; background: #12161d; }}
+  .card a {{ color: #e8e6df; text-decoration: none; font-weight: bold; }}
+  .card a:hover {{ color: #ffb454; }}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./index.html">Market Ledger</a>
+  <span class="tag">Stocks, indices and money maths explained simply — no hype, no tips.</span>
+  <nav>
+    <a href="./index.html">Home</a>
+    <a href="./category.html">Stock Market Explained</a>
+    <a href="./search.html">Search</a>
+    <a href="./about.html">About</a>
+  </nav>
+</header>
+<main>
+<h1>Search</h1><p><input id="q" type="search" placeholder="Type to search..." style="width:100%;padding:10px;font-size:1rem;"></p><div id="res"></div><script>const IDX=[{"title": "\"Compound Interest: The Quiet Math That Builds Wealth\"", "url": "compound-interest.html", "summary": "\"Compound interest explained with one simple example — why starting early beats investing more, and the rule of 72 in 30 seconds.\"", "lang": "en"}];const q=document.getElementById('q');const r=document.getElementById('res');function go(){const v=q.value.toLowerCase();r.innerHTML=IDX.filter(a=>a.title.toLowerCase().includes(v)||a.summary.toLowerCase().includes(v)).map(a=>'<div class="card"><a href="'+a.url+'">'+a.title+'</a></div>').join('');}q.addEventListener('input',go);go();</script>
+</main>
+<footer>
+  <a href="./privacy.html">Privacy Policy</a>
+  <a href="./editorial-policy.html">Editorial Policy</a>
+  <a href="./contact.html">Contact</a>
+  <a href="./disclaimer.html">Disclaimer</a>
+  <p>© 2026 Market Ledger. All stories and articles are original work of this site unless noted otherwise.</p>
+</footer>
+</body>
+</html>

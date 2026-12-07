@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ddewangan046.github.io/ai-website-network/marketledger/sitemap.xml
