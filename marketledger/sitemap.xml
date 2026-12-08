@@ -1,12 +1,12 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://usa-discover.pages.dev/about.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://usa-discover.pages.dev/category.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://usa-discover.pages.dev/compound-interest.html</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://usa-discover.pages.dev/compound-interest.html</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://usa-discover.pages.dev/img/compound-interest.jpg</image:loc></image:image></url>
 <url><loc>https://usa-discover.pages.dev/contact.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://usa-discover.pages.dev/disclaimer.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://usa-discover.pages.dev/dividends-explained.html</loc><lastmod>2026-12-08</lastmod></url>
+<url><loc>https://usa-discover.pages.dev/dividends-explained.html</loc><lastmod>2026-12-08</lastmod><image:image><image:loc>https://usa-discover.pages.dev/img/dividends-explained.jpg</image:loc></image:image></url>
 <url><loc>https://usa-discover.pages.dev/editorial-policy.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://usa-discover.pages.dev/index-funds-explained.html</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://usa-discover.pages.dev/index-funds-explained.html</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://usa-discover.pages.dev/img/index-funds-explained.jpg</image:loc></image:image></url>
 <url><loc>https://usa-discover.pages.dev/index.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://usa-discover.pages.dev/privacy.html</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://usa-discover.pages.dev/search.html</loc><lastmod>2026-12-08</lastmod></url>
