@@ -1,0 +1,15 @@
+# ToolSetu
+
+Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.
+
+Site: https://india-ai-tools.pages.dev/
+
+- ["प्रेजेंटेशन और पोस्टर के लिए मुफ़्त AI टूल — सच में काम करने वाला तरीका"](https://india-ai-tools.pages.dev/hi/presentation-poster-ai-tools.html): "बिना पैसे के अच्छे प्रेजेंटेशन और पोस्टर बनाइए — दो उपयोगी टूल, पाँच मिनट का तरीका, और ईमानदार सीमाएँ।"
+- ["Free AI Tools for Presentations and Posters (That Actually Work)"](https://india-ai-tools.pages.dev/presentations-ai-tools.html): "Make decent presentations and posters free with AI help — tools, a simple workflow, and honest limits for students and creators."
+- ["भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची"](https://india-ai-tools.pages.dev/hi/free-ai-tools-students.html): "पढ़ाई, नोट्स और रिवीज़न के लिए सच में मुफ़्त AI टूल — क्या वाकई मुफ़्त है, कहाँ सीमा है, और कैसे सबसे अच्छा उत्तर मिलेगा।"
+- ["परीक्षा की तैयारी के लिए मुफ़्त AI टूल — नोट्स, MCQ और रिवीज़न"](https://india-ai-tools.pages.dev/hi/pariksha-ke-liye-ai-tools.html): "परीक्षा की तैयारी में मुफ़्त AI टूल का सही इस्तेमाल — नोट्स बनाना, MCQ अभ्यास और रिवीज़न प्लान, बिना नकल किए सीखने का तरीका।"
+- ["Free AI Tools Indian Students Can Actually Use Without Paying"](https://india-ai-tools.pages.dev/free-ai-tools-students.html): "A practical, honest list of free AI tools for study, notes, revision and projects — what is genuinely free, and where the limits are."
+- ["ChatGPT, Gemini or Copilot: Which Free Plan Fits Students?"](https://india-ai-tools.pages.dev/chatgpt-gemini-copilot-students.html): "Three famous AI assistants compared for students — strengths, free-tier reality checks, and how to pick in five minutes."
+
+RSS: https://india-ai-tools.pages.dev/feed.xml
+Sitemap: https://india-ai-tools.pages.dev/sitemap.xml

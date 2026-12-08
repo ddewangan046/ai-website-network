@@ -1,0 +1,12 @@
+# Market Ledger
+
+Stocks, indices and money maths explained simply — no hype, no tips.
+
+Site: https://usa-discover.pages.dev/
+
+- ["Dividends Explained: Getting Paid to Hold Shares"](https://usa-discover.pages.dev/dividends-explained.html): "What a dividend is, why some companies pay them and others never do, and the traps beginners should know before chasing yield."
+- ["Index Funds Explained: Owning the Whole Market at Once"](https://usa-discover.pages.dev/index-funds-explained.html): "What an index fund is, why one fund can hold hundreds of companies, and the honest risks beginners should understand first."
+- ["Compound Interest: The Quiet Math That Builds Wealth"](https://usa-discover.pages.dev/compound-interest.html): "Compound interest explained with one simple example — why starting early beats investing more, and the rule of 72 in 30 seconds."
+
+RSS: https://usa-discover.pages.dev/feed.xml
+Sitemap: https://usa-discover.pages.dev/sitemap.xml

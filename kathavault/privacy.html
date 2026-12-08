@@ -12,6 +12,12 @@
 <meta property="og:description" content="Original Hindi aur English suspense kahaniyan aur comics.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://india-stories.pages.dev/img/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy">
+<meta name="twitter:description" content="Original Hindi aur English suspense kahaniyan aur comics.">
+<meta name="twitter:image" content="https://india-stories.pages.dev/img/hero.jpg">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="KathaVault">
 <link rel="alternate" type="application/rss+xml" title="KathaVault RSS" href="https://india-stories.pages.dev/feed.xml">
 
 <style>
@@ -124,6 +130,12 @@ article.spec a{color:var(--accent2);font-weight:700}
 .related h2{font-size:1.35rem;border-top:1px solid var(--line);padding-top:22px;margin-top:26px}
 .prevnext{display:flex;justify-content:space-between;gap:12px;margin:26px 0 8px;font-family:sans-serif;font-weight:700;flex-wrap:wrap}
 .prevnext a{color:var(--accent2)}
+.toc{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:12px;padding:16px 20px;margin:0 0 22px}
+.toc h2{margin:0 0 8px;font-size:1.05rem}
+.toc ul{margin:0;padding-left:20px}
+.toc li{margin:5px 0}
+.toc a{color:var(--accent2);font-weight:700}
+.readprogress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent2);z-index:60}
 footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
 .footgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr;gap:25px}
 .footgrid h3{margin:0 0 10px}
@@ -141,6 +153,7 @@ footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
 </style>
 </head>
 <body>
+<div class="readprogress" id="readProgress"></div>
 <div class="ticker"><div class="wrap"><span>🔥 <strong>Trending:</strong> accenture ceo &nbsp;•&nbsp; Nidal Hasan &nbsp;•&nbsp; LLM UI smells and how to avoid them</span><span class="ticker-right"><span id="todayDate"></span><span class="langswitch"></span><span class="socials"><a class="yt" href="https://www.youtube.com/results?search_query=KathaVault" target="_blank" rel="noopener" aria-label="Search on YouTube" title="Search on YouTube">▶</a><a class="pin" href="https://www.pinterest.com/search/pins/?q=KathaVault" target="_blank" rel="noopener" aria-label="Search on Pinterest" title="Search on Pinterest">P</a><a class="x" href="https://x.com/search?q=KathaVault" target="_blank" rel="noopener" aria-label="Search on X" title="Search on X">X</a><a class="fb" href="https://www.facebook.com/search/top?q=KathaVault" target="_blank" rel="noopener" aria-label="Search on Facebook" title="Search on Facebook">f</a><a class="ig" href="https://www.instagram.com/explore/search/keyword/?q=KathaVault" target="_blank" rel="noopener" aria-label="Search on Instagram" title="Search on Instagram">◎</a><a class="tg" href="https://t.me/share/url?url=https%3A//india-stories.pages.dev/&text=KathaVault" target="_blank" rel="noopener" aria-label="Share on Telegram" title="Share on Telegram">✈</a></span></span></div></div>
 <header><div class="wrap nav">
   <a class="brand" href="index.html"><span class="logo"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 38V17c6-4 12-4 18 1 6-5 12-5 18-1v21c-6-4-12-4-18 1-6-5-12-4-18-1Z" fill="#fff" opacity=".92"/><path d="M24 18v21" stroke="#1d1033" stroke-width="2.4"/><path d="M24 5l1.7 3.6 3.9.5-2.8 2.7.7 3.9-3.5-1.9-3.5 1.9.7-3.9-2.8-2.7 3.9-.5L24 5Z" fill="#ff8a3d"/></svg></span><span><b>KathaVault</b><small>Original Hindi aur English suspense kahaniyan aur comics.</small></span></a>
@@ -209,6 +222,9 @@ footer{background:var(--navy);color:#fff;margin-top:32px;padding:30px 0 18px}
       if(em) em.value='';
     });
   });
+  // Reading progress bar
+  var rp=document.getElementById('readProgress');
+  if(rp){ addEventListener('scroll',function(){ var h=document.documentElement; var m=h.scrollHeight-h.clientHeight; rp.style.width=(m>0?(h.scrollTop/m*100):0)+'%'; },{passive:true}); }
 })();
 </script>
 </body>

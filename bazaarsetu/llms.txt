@@ -1,0 +1,15 @@
+# BazaarSetu
+
+Indian stock market aur personal finance — Hindi aur English me, beginner-friendly.
+
+Site: https://india-discover.pages.dev/
+
+- ["म्यूचुअल फंड और शेयर में क्या अंतर है? शुरुआती लोगों के लिए सरल जवाब"](https://india-discover.pages.dev/hi/mutual-fund-shares-me-antar.html): "शेयर एक कंपनी का हिस्सा है, म्यूचुअल फंड कई कंपनियों की टोकरी — दोनों में असली अंतर, जोखिम और शुरुआती लोगों के लिए सही सोच समझें।"
+- ["Mutual Funds vs Stocks: What's the Difference for Beginners?"](https://india-discover.pages.dev/mutual-funds-vs-stocks.html): "Stocks or mutual funds — what you actually buy in each, the risk difference, and a simple way for beginners to think about both."
+- ["SIP क्या है? मासिक बचत से निवेश की शुरुआत कैसे करें"](https://india-discover.pages.dev/hi/sip-kya-hai.html): "SIP का पूरा मतलब आसान भाषा में — हर महीने छोटी रकम कैसे लंबी अवधि में संपत्ति बनती है, और शुरू करने से पहले किन बातों का ध्यान रखें।"
+- ["Nifty 50 क्या है? पहली बार निवेश करने वालों के लिए आसान गाइड"](https://india-discover.pages.dev/hi/nifty50-guide.html): "Nifty 50 असल में है क्या, इसमें 50 कंपनियाँ कौन चुनता है, और नया निवेशक इससे क्या सीख सकता है — आसान हिंदी में पूरी जानकारी।"
+- ["Nifty 50 Explained: A First-Time Investor's Guide to India's Benchmark Index"](https://india-discover.pages.dev/nifty50-guide.html): "What the Nifty 50 actually is, who picks its 50 companies, and what it can and cannot tell a first-time investor in India."
+- ["Demat Account Explained: Your First Key to the Indian Stock Market"](https://india-discover.pages.dev/demat-account-explained.html): "What a demat account actually holds, how it differs from a trading account, and the charges to check before opening one."
+
+RSS: https://india-discover.pages.dev/feed.xml
+Sitemap: https://india-discover.pages.dev/sitemap.xml
