@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["Musk AI Data Center Pollution Visible From Space: What 69 Turbines and 19x the Limit Mean"](https://usa-ai-tools.pages.dev/musk-ai-data-center-pollution-visible-from-space.html): Reported - 69 portable gas turbines at a Musk-linked AI data center in Mississippi emit 19x the permitted nitrogen dioxide rate.
 - ["Run a Local AI Chatbot on an Old Laptop in 15 Minutes"](https://usa-ai-tools.pages.dev/local-ai-old-laptop.html): "Run a private AI chatbot on a modest laptop with Ollama — install steps, model sizes, and honest speed expectations."
 - ["Ollama vs LM Studio: Running AI Models on Your Own Computer"](https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html): "Two popular ways to run AI models locally compared honestly — command line vs friendly app, plus who each one suits best."
 - ["Free Coding Assistants Worth Trying (Beyond the Paid Ones)"](https://usa-ai-tools.pages.dev/free-coding-assistants.html): "Free and open coding assistants compared honestly — what they do well, where the limits are, and how to pick your first one."

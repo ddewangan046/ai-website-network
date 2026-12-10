@@ -4,6 +4,8 @@ Original Hindi aur English suspense kahaniyan aur comics.
 
 Site: https://india-stories.pages.dev/
 
+- ["पहाड़ी सुरंग से पहले आख़िरी चाय की टपरी"](https://india-stories.pages.dev/hi/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri.html): रात की पाली में चाय बेचने वाले रमेश को हर आधी रात एक ही चुप ट्रक दिखता है, और एक कप चाय के साथ सच सामने आता है।
+- ["The Last Tea Stall Before the Mountain Tunnel"](https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html): A night-shift tea seller on a Himachal highway notices the same silent truck stopping at his stall every midnight, and one cup of chai reveals why.
 - ["खोई हुई गलियों का नक्शा बनाने वाला"](https://india-stories.pages.dev/hi/khoi-galiyon-ka-naksha.html): "एक बुज़ुर्ग़ नक्शा-नवीस ऐसी गलियों के नक्शे बनाता है जो असल में हैं ही नहीं — एक रात उसका अपना रास्ता काग़ज़ पर उतर आता है।"
 - ["The Cartographer of Lost Streets"](https://india-stories.pages.dev/the-cartographer-of-lost-streets.html): "A mapmaker draws streets that vanish by morning. One night, a road appears that leads straight to his own front door."
 - ["गायब होती ट्रेन — अध्याय 1 (हिंदी)"](https://india-stories.pages.dev/hi/the-vanishing-express.html): "हर रात 11:40 वाली लोकल ट्रेन एक रात 11:17 बजे आती है — और रुकती है एक ऐसे स्टेशन पर जो है ही नहीं। सस्पेंस कहानी, पहला अध्याय।"

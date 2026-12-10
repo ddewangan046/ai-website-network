@@ -4,6 +4,8 @@ Indian stock market aur personal finance — Hindi aur English me, beginner-frie
 
 Site: https://india-discover.pages.dev/
 
+- ["भारत का शेयर बाज़ार आज: NSE, BSE और ट्रेडिंग की बुनियादी समझ"](https://india-discover.pages.dev/hi/bharat-share-bazaar-aaj.html): भारत में शेयर बाज़ार आज कैसे चलता है, NSE और BSE की भूमिका, ट्रेडिंग समय और नए निवेशकों के लिए ज़रूरी सावधानियाँ समझें।
+- ["Stock Market India Today: NSE, BSE aur Trading ki Basic Samajh"](https://india-discover.pages.dev/stock-market-india-today.html): Stock market India today kaise kaam karta hai, NSE aur BSE ka role, trading timings aur retail investor ke liye basic safety points samajhein.
 - ["म्यूचुअल फंड और शेयर में क्या अंतर है? शुरुआती लोगों के लिए सरल जवाब"](https://india-discover.pages.dev/hi/mutual-fund-shares-me-antar.html): "शेयर एक कंपनी का हिस्सा है, म्यूचुअल फंड कई कंपनियों की टोकरी — दोनों में असली अंतर, जोखिम और शुरुआती लोगों के लिए सही सोच समझें।"
 - ["Mutual Funds vs Stocks: What's the Difference for Beginners?"](https://india-discover.pages.dev/mutual-funds-vs-stocks.html): "Stocks or mutual funds — what you actually buy in each, the risk difference, and a simple way for beginners to think about both."
 - ["SIP क्या है? मासिक बचत से निवेश की शुरुआत कैसे करें"](https://india-discover.pages.dev/hi/sip-kya-hai.html): "SIP का पूरा मतलब आसान भाषा में — हर महीने छोटी रकम कैसे लंबी अवधि में संपत्ति बनती है, और शुरू करने से पहले किन बातों का ध्यान रखें।"
