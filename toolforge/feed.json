@@ -1,0 +1,98 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "ToolForge",
+ "home_page_url": "https://usa-ai-tools.pages.dev/",
+ "feed_url": "https://usa-ai-tools.pages.dev/feed.json",
+ "description": "New AI tools, GitHub gems and open-source finds — tested, explained, free-first.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://usa-ai-tools.pages.dev/github-sponsors-fee-bug-1k-donation-explained.html",
+   "url": "https://usa-ai-tools.pages.dev/github-sponsors-fee-bug-1k-donation-explained.html",
+   "title": "\"GitHub Sponsors Took a $1k Fee on a $1k Donation: What Happened and How to Check Yours\"",
+   "summary": "A reported GitHub Sponsors bug appeared to take a $1k fee on a $1k donation, and here is how to check your own payouts and records.",
+   "image": "https://usa-ai-tools.pages.dev/img/github-sponsors-fee-bug-1k-donation-explained.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://usa-ai-tools.pages.dev/musk-ai-data-center-pollution-visible-from-space.html",
+   "url": "https://usa-ai-tools.pages.dev/musk-ai-data-center-pollution-visible-from-space.html",
+   "title": "\"Musk AI Data Center Pollution Visible From Space: What 69 Turbines and 19x the Limit Mean\"",
+   "summary": "Reported - 69 portable gas turbines at a Musk-linked AI data center in Mississippi emit 19x the permitted nitrogen dioxide rate.",
+   "image": "https://usa-ai-tools.pages.dev/img/musk-ai-data-center-pollution-visible-from-space.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://usa-ai-tools.pages.dev/local-ai-old-laptop.html",
+   "url": "https://usa-ai-tools.pages.dev/local-ai-old-laptop.html",
+   "title": "\"Run a Local AI Chatbot on an Old Laptop in 15 Minutes\"",
+   "summary": "\"Run a private AI chatbot on a modest laptop with Ollama — install steps, model sizes, and honest speed expectations.\"",
+   "image": "https://usa-ai-tools.pages.dev/img/local-ai-old-laptop.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html",
+   "url": "https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html",
+   "title": "\"Ollama vs LM Studio: Running AI Models on Your Own Computer\"",
+   "summary": "\"Two popular ways to run AI models locally compared honestly — command line vs friendly app, plus who each one suits best.\"",
+   "image": "https://usa-ai-tools.pages.dev/img/ollama-vs-lmstudio.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://usa-ai-tools.pages.dev/free-coding-assistants.html",
+   "url": "https://usa-ai-tools.pages.dev/free-coding-assistants.html",
+   "title": "\"Free Coding Assistants Worth Trying (Beyond the Paid Ones)\"",
+   "summary": "\"Free and open coding assistants compared honestly — what they do well, where the limits are, and how to pick your first one.\"",
+   "image": "https://usa-ai-tools.pages.dev/img/free-coding-assistants.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://usa-ai-tools.pages.dev/free-open-source-ai-tools.html",
+   "url": "https://usa-ai-tools.pages.dev/free-open-source-ai-tools.html",
+   "title": "\"5 Free Open-Source AI Tools You Can Run on an Old Laptop\"",
+   "summary": "\"Five genuinely free, open-source AI tools that run on modest hardware — transcription, local chat, photos and more, with links.\"",
+   "image": "https://usa-ai-tools.pages.dev/img/free-open-source-ai-tools.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  }
+ ]
+}

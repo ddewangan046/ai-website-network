@@ -1,0 +1,85 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "BazaarSetu",
+ "home_page_url": "https://india-discover.pages.dev/",
+ "feed_url": "https://india-discover.pages.dev/feed.json",
+ "description": "Indian stock market aur personal finance — Hindi aur English me, beginner-friendly.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://india-discover.pages.dev/indian-stock-market-timings-guide.html",
+   "url": "https://india-discover.pages.dev/indian-stock-market-timings-guide.html",
+   "title": "\"Indian stock market timings: kab khulta hai, kab band hota hai\"",
+   "summary": "Indian stock market Monday se Friday subah 9 baj kar 15 minute se dopahar 3 baj kar 30 minute tak IST par chalta hai, holidays par band rehta hai.",
+   "image": "https://india-discover.pages.dev/img/indian-stock-market-timings-guide.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/stock-market-india-today.html",
+   "url": "https://india-discover.pages.dev/stock-market-india-today.html",
+   "title": "\"Stock Market India Today: NSE, BSE aur Trading ki Basic Samajh\"",
+   "summary": "Stock market India today kaise kaam karta hai, NSE aur BSE ka role, trading timings aur retail investor ke liye basic safety points samajhein.",
+   "image": "https://india-discover.pages.dev/img/stock-market-india-today.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/mutual-funds-vs-stocks.html",
+   "url": "https://india-discover.pages.dev/mutual-funds-vs-stocks.html",
+   "title": "\"Mutual Funds vs Stocks: What's the Difference for Beginners?\"",
+   "summary": "\"Stocks or mutual funds — what you actually buy in each, the risk difference, and a simple way for beginners to think about both.\"",
+   "image": "https://india-discover.pages.dev/img/mutual-funds-vs-stocks.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/nifty50-guide.html",
+   "url": "https://india-discover.pages.dev/nifty50-guide.html",
+   "title": "\"Nifty 50 Explained: A First-Time Investor's Guide to India's Benchmark Index\"",
+   "summary": "\"What the Nifty 50 actually is, who picks its 50 companies, and what it can and cannot tell a first-time investor in India.\"",
+   "image": "https://india-discover.pages.dev/img/nifty50-guide.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/demat-account-explained.html",
+   "url": "https://india-discover.pages.dev/demat-account-explained.html",
+   "title": "\"Demat Account Explained: Your First Key to the Indian Stock Market\"",
+   "summary": "\"What a demat account actually holds, how it differs from a trading account, and the charges to check before opening one.\"",
+   "image": "https://india-discover.pages.dev/img/demat-account-explained.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "KathaVault",
+ "home_page_url": "https://india-stories.pages.dev/",
+ "feed_url": "https://india-stories.pages.dev/feed.json",
+ "description": "Original Hindi aur English suspense kahaniyan aur comics.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://india-stories.pages.dev/midnight-announcement-platform-four.html",
+   "url": "https://india-stories.pages.dev/midnight-announcement-platform-four.html",
+   "title": "\"The Midnight Announcement on Platform Four\"",
+   "summary": "A tea seller on Mohanpur platform four hears a midnight announcement for a train that does not exist and must decide whether to board.",
+   "image": "https://india-stories.pages.dev/img/midnight-announcement-platform-four.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html",
+   "url": "https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html",
+   "title": "\"The Last Tea Stall Before the Mountain Tunnel\"",
+   "summary": "A night-shift tea seller on a Himachal highway notices the same silent truck stopping at his stall every midnight, and one cup of chai reveals why.",
+   "image": "https://india-stories.pages.dev/img/the-last-tea-stall-before-the-mountain-tunnel.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://india-stories.pages.dev/the-cartographer-of-lost-streets.html",
+   "url": "https://india-stories.pages.dev/the-cartographer-of-lost-streets.html",
+   "title": "\"The Cartographer of Lost Streets\"",
+   "summary": "\"A mapmaker draws streets that vanish by morning. One night, a road appears that leads straight to his own front door.\"",
+   "image": "https://india-stories.pages.dev/img/the-cartographer-of-lost-streets.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://india-stories.pages.dev/the-vanishing-express.html",
+   "url": "https://india-stories.pages.dev/the-vanishing-express.html",
+   "title": "\"The Vanishing Express — Chapter 1 (English)\"",
+   "summary": "\"Train 12951 leaves on time every night — except the night it arrives at a station that does not exist. Suspense series, chapter one.\"",
+   "image": "https://india-stories.pages.dev/img/the-vanishing-express.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://india-stories.pages.dev/the-midnight-parcel.html",
+   "url": "https://india-stories.pages.dev/the-midnight-parcel.html",
+   "title": "\"The Midnight Parcel\"",
+   "summary": "\"A parcel arrives at midnight addressed to someone who died twenty years ago. A mail-room mystery in one sitting.\"",
+   "image": "https://india-stories.pages.dev/img/the-midnight-parcel.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  }
+ ]
+}

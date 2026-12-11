@@ -1,0 +1,85 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "BazaarSetu",
+ "home_page_url": "https://india-discover.pages.dev/",
+ "feed_url": "https://india-discover.pages.dev/hi/feed.json",
+ "description": "Indian stock market aur personal finance — Hindi aur English me, beginner-friendly.",
+ "language": "hi",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://india-discover.pages.dev/hi/bharatiya-share-bazaar-samay-guide.html",
+   "url": "https://india-discover.pages.dev/hi/bharatiya-share-bazaar-samay-guide.html",
+   "title": "\"भारतीय शेयर बाज़ार का समय: कब खुलता और कब बंद होता है\"",
+   "summary": "भारतीय शेयर बाज़ार सोमवार से शुक्रवार सुबह 9 बजकर 15 मिनट से दोपहर 3 बजकर 30 मिनट (IST) तक खुला रहता है, छुट्टी के दिन बंद रहता है।",
+   "image": "https://india-discover.pages.dev/img/bharatiya-share-bazaar-samay-guide-hi.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/hi/bharat-share-bazaar-aaj.html",
+   "url": "https://india-discover.pages.dev/hi/bharat-share-bazaar-aaj.html",
+   "title": "\"भारत का शेयर बाज़ार आज: NSE, BSE और ट्रेडिंग की बुनियादी समझ\"",
+   "summary": "भारत में शेयर बाज़ार आज कैसे चलता है, NSE और BSE की भूमिका, ट्रेडिंग समय और नए निवेशकों के लिए ज़रूरी सावधानियाँ समझें।",
+   "image": "https://india-discover.pages.dev/img/bharat-share-bazaar-aaj-hi.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/hi/mutual-fund-shares-me-antar.html",
+   "url": "https://india-discover.pages.dev/hi/mutual-fund-shares-me-antar.html",
+   "title": "\"म्यूचुअल फंड और शेयर में क्या अंतर है? शुरुआती लोगों के लिए सरल जवाब\"",
+   "summary": "\"शेयर एक कंपनी का हिस्सा है, म्यूचुअल फंड कई कंपनियों की टोकरी — दोनों में असली अंतर, जोखिम और शुरुआती लोगों के लिए सही सोच समझें।\"",
+   "image": "https://india-discover.pages.dev/img/mutual-fund-shares-me-antar-hi.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/hi/sip-kya-hai.html",
+   "url": "https://india-discover.pages.dev/hi/sip-kya-hai.html",
+   "title": "\"SIP क्या है? मासिक बचत से निवेश की शुरुआत कैसे करें\"",
+   "summary": "\"SIP का पूरा मतलब आसान भाषा में — हर महीने छोटी रकम कैसे लंबी अवधि में संपत्ति बनती है, और शुरू करने से पहले किन बातों का ध्यान रखें।\"",
+   "image": "https://india-discover.pages.dev/img/sip-kya-hai-hi.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/hi/nifty50-guide.html",
+   "url": "https://india-discover.pages.dev/hi/nifty50-guide.html",
+   "title": "\"Nifty 50 क्या है? पहली बार निवेश करने वालों के लिए आसान गाइड\"",
+   "summary": "\"Nifty 50 असल में है क्या, इसमें 50 कंपनियाँ कौन चुनता है, और नया निवेशक इससे क्या सीख सकता है — आसान हिंदी में पूरी जानकारी।\"",
+   "image": "https://india-discover.pages.dev/img/nifty50-guide-hi.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  }
+ ]
+}

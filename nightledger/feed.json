@@ -1,0 +1,124 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Night Ledger",
+ "home_page_url": "https://usa-stories.pages.dev/",
+ "feed_url": "https://usa-stories.pages.dev/feed.json",
+ "description": "Original suspense stories and comic episodes, new every week.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://usa-stories.pages.dev/midnight-ferry-across-fog-harbor.html",
+   "url": "https://usa-stories.pages.dev/midnight-ferry-across-fog-harbor.html",
+   "title": "\"Midnight Ferry Across Fog Harbor\"",
+   "summary": "A ferry captain carries one last passenger across a harbor that no longer appears on any chart, and learns why the fog never lifts.",
+   "image": "https://usa-stories.pages.dev/img/midnight-ferry-across-fog-harbor.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-late-shift-radio-operator-who-heard-tomorrows-weather.html",
+   "url": "https://usa-stories.pages.dev/the-late-shift-radio-operator-who-heard-tomorrows-weather.html",
+   "title": "\"The Late-Shift Radio Operator Who Heard Tomorrow's Weather\"",
+   "summary": "A night-shift radio operator in rural Nebraska picks up a forecast for tomorrow, then watches the sky match every word of it.",
+   "image": "https://usa-stories.pages.dev/img/the-late-shift-radio-operator-who-heard-tomorrows-weather.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-night-train-to-bellmere.html",
+   "url": "https://usa-stories.pages.dev/the-night-train-to-bellmere.html",
+   "title": "\"The Night Train to Bellmere\"",
+   "summary": "\"One passenger boards a train that is not on any timetable, to a town that is not on any map. A short mystery story.\"",
+   "image": "https://usa-stories.pages.dev/img/the-night-train-to-bellmere.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "mystery",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-lighthouse-keepers-last-shift.html",
+   "url": "https://usa-stories.pages.dev/the-lighthouse-keepers-last-shift.html",
+   "title": "\"The Lighthouse Keeper's Last Shift\"",
+   "summary": "\"On his final night keeping the Gull Rock beacon, Elias logs a second light answering him from the fog — and keeps his own lamp burning until dawn.\"",
+   "image": "https://usa-stories.pages.dev/img/the-lighthouse-keepers-last-shift.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-last-log.html",
+   "url": "https://usa-stories.pages.dev/the-last-log.html",
+   "title": "\"The Lighthouse Keeper's Last Log — Chapter 1\"",
+   "summary": "\"A keeper signs his name in a logbook that should have been empty for forty years. A slow-burn suspense story, chapter one.\"",
+   "image": "https://usa-stories.pages.dev/img/the-last-log.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "mystery",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-last-ferry.html",
+   "url": "https://usa-stories.pages.dev/the-last-ferry.html",
+   "title": "\"The Last Ferry to Hollow Bay\"",
+   "summary": "\"The ferry to Hollow Bay sank forty years ago. The ticket office still opens every night at six. A short horror story.\"",
+   "image": "https://usa-stories.pages.dev/img/the-last-ferry.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "horror",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/house-at-the-end-of-the-road.html",
+   "url": "https://usa-stories.pages.dev/house-at-the-end-of-the-road.html",
+   "title": "\"The House at the End of the Road\"",
+   "summary": "\"Every night a light appears in the abandoned house at the end of the road. Tonight, someone answers it. A short horror story.\"",
+   "image": "https://usa-stories.pages.dev/img/house-at-the-end-of-the-road.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "horror",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-clockmakers-final-hour.html",
+   "url": "https://usa-stories.pages.dev/the-clockmakers-final-hour.html",
+   "title": "\"The Clockmaker's Final Hour\"",
+   "summary": "\"Every clock in the clockmaker's shop stops at the same minute. He insists it is the only honest time. A mystery story.\"",
+   "image": "https://usa-stories.pages.dev/img/the-clockmakers-final-hour.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "mystery",
+    "stories-comics-suspense"
+   ]
+  }
+ ]
+}

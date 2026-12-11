@@ -1,0 +1,85 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Market Ledger",
+ "home_page_url": "https://usa-discover.pages.dev/",
+ "feed_url": "https://usa-discover.pages.dev/feed.json",
+ "description": "Stocks, indices and money maths explained simply — no hype, no tips.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://usa-discover.pages.dev/stock-market-holidays-2026.html",
+   "url": "https://usa-discover.pages.dev/stock-market-holidays-2026.html",
+   "title": "\"Market Holidays in 2026: Which US Days the Stock Market Is Closed\"",
+   "summary": "Learn which US stock market holidays fall in 2026, how closures affect trades, and where to confirm exact dates before investing.",
+   "image": "https://usa-discover.pages.dev/img/stock-market-holidays-2026.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
+   "id": "https://usa-discover.pages.dev/ai-drag-stock-market-explained.html",
+   "url": "https://usa-discover.pages.dev/ai-drag-stock-market-explained.html",
+   "title": "\"The AI Drag on the Stock Market Is Worse Than It Looks\"",
+   "summary": "Why AI-related shifts can weigh on the broader US stock market, how index concentration hides it, and what everyday investors can check before reacting",
+   "image": "https://usa-discover.pages.dev/img/ai-drag-stock-market-explained.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
+   "id": "https://usa-discover.pages.dev/dividends-explained.html",
+   "url": "https://usa-discover.pages.dev/dividends-explained.html",
+   "title": "\"Dividends Explained: Getting Paid to Hold Shares\"",
+   "summary": "\"What a dividend is, why some companies pay them and others never do, and the traps beginners should know before chasing yield.\"",
+   "image": "https://usa-discover.pages.dev/img/dividends-explained.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
+   "id": "https://usa-discover.pages.dev/index-funds-explained.html",
+   "url": "https://usa-discover.pages.dev/index-funds-explained.html",
+   "title": "\"Index Funds Explained: Owning the Whole Market at Once\"",
+   "summary": "\"What an index fund is, why one fund can hold hundreds of companies, and the honest risks beginners should understand first.\"",
+   "image": "https://usa-discover.pages.dev/img/index-funds-explained.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
+   "id": "https://usa-discover.pages.dev/compound-interest.html",
+   "url": "https://usa-discover.pages.dev/compound-interest.html",
+   "title": "\"Compound Interest: The Quiet Math That Builds Wealth\"",
+   "summary": "\"Compound interest explained with one simple example — why starting early beats investing more, and the rule of 72 in 30 seconds.\"",
+   "image": "https://usa-discover.pages.dev/img/compound-interest.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  }
+ ]
+}

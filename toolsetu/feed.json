@@ -1,0 +1,85 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "ToolSetu",
+ "home_page_url": "https://india-ai-tools.pages.dev/",
+ "feed_url": "https://india-ai-tools.pages.dev/feed.json",
+ "description": "Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.",
+ "language": "en",
+ "hubs": [
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.appspot.com/"
+  },
+  {
+   "type": "WebSub",
+   "url": "https://pubsubhubbub.superfeedr.com/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://india-ai-tools.pages.dev/free-offline-gst-billing-software-indian-shops.html",
+   "url": "https://india-ai-tools.pages.dev/free-offline-gst-billing-software-indian-shops.html",
+   "title": "\"Free Offline GST Billing Software for Indian Shops (₹0 Yearly Fee)\"",
+   "summary": "Stop paying yearly billing subscriptions — learn how Indian shops can run free MIT open-source offline GST billing on Windows or Linux with local data privacy.",
+   "image": "https://india-ai-tools.pages.dev/img/free-offline-gst-billing-software-indian-shops.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-guide.html",
+   "url": "https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-guide.html",
+   "title": "\"ChatGPT jaise AI tools: Bharat ke students aur chhote business ke liye poori guide\"",
+   "summary": "Learn which AI tools like ChatGPT suit Indian students and small businesses, how to pick one, free options, and safe use tips.",
+   "image": "https://india-ai-tools.pages.dev/img/ai-tools-like-chatgpt-india-guide.jpg",
+   "date_published": "2026-12-10T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://india-ai-tools.pages.dev/presentations-ai-tools.html",
+   "url": "https://india-ai-tools.pages.dev/presentations-ai-tools.html",
+   "title": "\"Free AI Tools for Presentations and Posters (That Actually Work)\"",
+   "summary": "\"Make decent presentations and posters free with AI help — tools, a simple workflow, and honest limits for students and creators.\"",
+   "image": "https://india-ai-tools.pages.dev/img/presentations-ai-tools.jpg",
+   "date_published": "2026-12-08T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://india-ai-tools.pages.dev/free-ai-tools-students.html",
+   "url": "https://india-ai-tools.pages.dev/free-ai-tools-students.html",
+   "title": "\"Free AI Tools Indian Students Can Actually Use Without Paying\"",
+   "summary": "\"A practical, honest list of free AI tools for study, notes, revision and projects — what is genuinely free, and where the limits are.\"",
+   "image": "https://india-ai-tools.pages.dev/img/free-ai-tools-students.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
+   "id": "https://india-ai-tools.pages.dev/chatgpt-gemini-copilot-students.html",
+   "url": "https://india-ai-tools.pages.dev/chatgpt-gemini-copilot-students.html",
+   "title": "\"ChatGPT, Gemini or Copilot: Which Free Plan Fits Students?\"",
+   "summary": "\"Three famous AI assistants compared for students — strengths, free-tier reality checks, and how to pick in five minutes.\"",
+   "image": "https://india-ai-tools.pages.dev/img/chatgpt-gemini-copilot-students.jpg",
+   "date_published": "2026-12-07T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  }
+ ]
+}
