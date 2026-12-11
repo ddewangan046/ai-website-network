@@ -1,6 +1,6 @@
 # ToolSetu
 
-Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.
+छात्रों और छोटे कारोबार के लिए मुफ़्त AI टूल्स और उपयोगी गाइड हिंदी में।
 
 Site: https://india-ai-tools.pages.dev/
 

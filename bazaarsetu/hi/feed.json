@@ -3,7 +3,7 @@
  "title": "BazaarSetu",
  "home_page_url": "https://india-discover.pages.dev/",
  "feed_url": "https://india-discover.pages.dev/hi/feed.json",
- "description": "Indian stock market aur personal finance — Hindi aur English me, beginner-friendly.",
+ "description": "भारतीय शेयर बाज़ार और निवेश की बुनियादी समझ — आसान हिंदी में।",
  "language": "hi",
  "hubs": [
   {
@@ -22,6 +22,19 @@
    "title": "\"भारतीय शेयर बाज़ार का समय: कब खुलता और कब बंद होता है\"",
    "summary": "भारतीय शेयर बाज़ार सोमवार से शुक्रवार सुबह 9 बजकर 15 मिनट से दोपहर 3 बजकर 30 मिनट (IST) तक खुला रहता है, छुट्टी के दिन बंद रहता है।",
    "image": "https://india-discover.pages.dev/img/bharatiya-share-bazaar-samay-guide-hi.jpg",
+   "date_published": "2026-12-11T09:00:00+05:30",
+   "language": "hi",
+   "tags": [
+    "finance",
+    "stock-market-india"
+   ]
+  },
+  {
+   "id": "https://india-discover.pages.dev/hi/demat-account-hindi.html",
+   "url": "https://india-discover.pages.dev/hi/demat-account-hindi.html",
+   "title": "\"डीमैट खाता क्या है? भारतीय शेयर बाज़ार में निवेश की पहली सीढ़ी\"",
+   "summary": "डीमैट खाता क्या रखता है, यह ट्रेडिंग खाते से कैसे अलग है और खाता खोलने से पहले कौन से शुल्क ज़रूर जांचें।",
+   "image": "https://india-discover.pages.dev/img/demat-account-hindi-hi.jpg",
    "date_published": "2026-12-11T09:00:00+05:30",
    "language": "hi",
    "tags": [

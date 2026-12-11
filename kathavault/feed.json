@@ -3,8 +3,8 @@
  "title": "KathaVault",
  "home_page_url": "https://india-stories.pages.dev/",
  "feed_url": "https://india-stories.pages.dev/feed.json",
- "description": "Original Hindi aur English suspense kahaniyan aur comics.",
- "language": "en",
+ "description": "मूल हिंदी कहानियाँ, रहस्य और कॉमिक्स — भारतीय पाठकों के लिए।",
+ "language": "hi",
  "hubs": [
   {
    "type": "WebSub",
@@ -17,65 +17,65 @@
  ],
  "items": [
   {
-   "id": "https://india-stories.pages.dev/midnight-announcement-platform-four.html",
-   "url": "https://india-stories.pages.dev/midnight-announcement-platform-four.html",
-   "title": "\"The Midnight Announcement on Platform Four\"",
-   "summary": "A tea seller on Mohanpur platform four hears a midnight announcement for a train that does not exist and must decide whether to board.",
-   "image": "https://india-stories.pages.dev/img/midnight-announcement-platform-four.jpg",
+   "id": "https://india-stories.pages.dev/hi/aadhi-raat-ki-ghoshana-platform-chaar.html",
+   "url": "https://india-stories.pages.dev/hi/aadhi-raat-ki-ghoshana-platform-chaar.html",
+   "title": "\"आधी रात की घोषणा: प्लेटफ़ॉर्म चार\"",
+   "summary": "मोहनपुर स्टेशन पर आधी रात को एक ऐसी ट्रेन की घोषणा होती है जो रिकॉर्ड में नहीं, और चाय वाले रमेश को सवार होने का फैसला लेना है।",
+   "image": "https://india-stories.pages.dev/img/aadhi-raat-ki-ghoshana-platform-chaar-hi.jpg",
    "date_published": "2026-12-11T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "suspense",
     "stories-comics-suspense"
    ]
   },
   {
-   "id": "https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html",
-   "url": "https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html",
-   "title": "\"The Last Tea Stall Before the Mountain Tunnel\"",
-   "summary": "A night-shift tea seller on a Himachal highway notices the same silent truck stopping at his stall every midnight, and one cup of chai reveals why.",
-   "image": "https://india-stories.pages.dev/img/the-last-tea-stall-before-the-mountain-tunnel.jpg",
+   "id": "https://india-stories.pages.dev/hi/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri.html",
+   "url": "https://india-stories.pages.dev/hi/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri.html",
+   "title": "\"पहाड़ी सुरंग से पहले आख़िरी चाय की टपरी\"",
+   "summary": "रात की पाली में चाय बेचने वाले रमेश को हर आधी रात एक ही चुप ट्रक दिखता है, और एक कप चाय के साथ सच सामने आता है।",
+   "image": "https://india-stories.pages.dev/img/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri-hi.jpg",
    "date_published": "2026-12-10T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "suspense",
     "stories-comics-suspense"
    ]
   },
   {
-   "id": "https://india-stories.pages.dev/the-cartographer-of-lost-streets.html",
-   "url": "https://india-stories.pages.dev/the-cartographer-of-lost-streets.html",
-   "title": "\"The Cartographer of Lost Streets\"",
-   "summary": "\"A mapmaker draws streets that vanish by morning. One night, a road appears that leads straight to his own front door.\"",
-   "image": "https://india-stories.pages.dev/img/the-cartographer-of-lost-streets.jpg",
+   "id": "https://india-stories.pages.dev/hi/khoi-galiyon-ka-naksha.html",
+   "url": "https://india-stories.pages.dev/hi/khoi-galiyon-ka-naksha.html",
+   "title": "\"खोई हुई गलियों का नक्शा बनाने वाला\"",
+   "summary": "\"एक बुज़ुर्ग़ नक्शा-नवीस ऐसी गलियों के नक्शे बनाता है जो असल में हैं ही नहीं — एक रात उसका अपना रास्ता काग़ज़ पर उतर आता है।\"",
+   "image": "https://india-stories.pages.dev/img/khoi-galiyon-ka-naksha-hi.jpg",
    "date_published": "2026-12-08T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "suspense",
     "stories-comics-suspense"
    ]
   },
   {
-   "id": "https://india-stories.pages.dev/the-vanishing-express.html",
-   "url": "https://india-stories.pages.dev/the-vanishing-express.html",
-   "title": "\"The Vanishing Express — Chapter 1 (English)\"",
-   "summary": "\"Train 12951 leaves on time every night — except the night it arrives at a station that does not exist. Suspense series, chapter one.\"",
-   "image": "https://india-stories.pages.dev/img/the-vanishing-express.jpg",
+   "id": "https://india-stories.pages.dev/hi/the-vanishing-express.html",
+   "url": "https://india-stories.pages.dev/hi/the-vanishing-express.html",
+   "title": "\"गायब होती ट्रेन — अध्याय 1 (हिंदी)\"",
+   "summary": "\"हर रात 11:40 वाली लोकल ट्रेन एक रात 11:17 बजे आती है — और रुकती है एक ऐसे स्टेशन पर जो है ही नहीं। सस्पेंस कहानी, पहला अध्याय।\"",
+   "image": "https://india-stories.pages.dev/img/the-vanishing-express-hi.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "suspense",
     "stories-comics-suspense"
    ]
   },
   {
-   "id": "https://india-stories.pages.dev/the-midnight-parcel.html",
-   "url": "https://india-stories.pages.dev/the-midnight-parcel.html",
-   "title": "\"The Midnight Parcel\"",
-   "summary": "\"A parcel arrives at midnight addressed to someone who died twenty years ago. A mail-room mystery in one sitting.\"",
-   "image": "https://india-stories.pages.dev/img/the-midnight-parcel.jpg",
+   "id": "https://india-stories.pages.dev/hi/aadhi-raat-ka-parcel.html",
+   "url": "https://india-stories.pages.dev/hi/aadhi-raat-ka-parcel.html",
+   "title": "\"आधी रात का पार्सल\"",
+   "summary": "\"आधी रात को एक पार्सल आता है, जिस पर नाम उस आदमी का है जो बीस साल पहले चल बसा था। एक छोटे से डाकघर की सस्पेंस कहानी।\"",
+   "image": "https://india-stories.pages.dev/img/aadhi-raat-ka-parcel-hi.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "suspense",
     "stories-comics-suspense"

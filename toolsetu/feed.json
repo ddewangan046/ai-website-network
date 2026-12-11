@@ -3,8 +3,8 @@
  "title": "ToolSetu",
  "home_page_url": "https://india-ai-tools.pages.dev/",
  "feed_url": "https://india-ai-tools.pages.dev/feed.json",
- "description": "Free AI tools aur open-source projects — Hindi aur English me, India ke users ke liye.",
- "language": "en",
+ "description": "छात्रों और छोटे कारोबार के लिए मुफ़्त AI टूल्स और उपयोगी गाइड हिंदी में।",
+ "language": "hi",
  "hubs": [
   {
    "type": "WebSub",
@@ -17,65 +17,65 @@
  ],
  "items": [
   {
-   "id": "https://india-ai-tools.pages.dev/free-offline-gst-billing-software-indian-shops.html",
-   "url": "https://india-ai-tools.pages.dev/free-offline-gst-billing-software-indian-shops.html",
-   "title": "\"Free Offline GST Billing Software for Indian Shops (₹0 Yearly Fee)\"",
-   "summary": "Stop paying yearly billing subscriptions — learn how Indian shops can run free MIT open-source offline GST billing on Windows or Linux with local data privacy.",
-   "image": "https://india-ai-tools.pages.dev/img/free-offline-gst-billing-software-indian-shops.jpg",
+   "id": "https://india-ai-tools.pages.dev/hi/dukaan-ke-liye-muft-offline-gst-billing-software.html",
+   "url": "https://india-ai-tools.pages.dev/hi/dukaan-ke-liye-muft-offline-gst-billing-software.html",
+   "title": "\"दुकान के लिए मुफ़्त ऑफ़लाइन GST बिलिंग सॉफ्टवेयर — बिना सालाना फीस के\"",
+   "summary": "हर साल बिलिंग सॉफ्टवेयर रिन्यूअल के पैसे बचाएं — भारतीय दुकानों के लिए मुफ़्त ओपन-सोर्स ऑफ़लाइन GST बिलिंग सॉफ्टवेयर के फीचर्स और सेटअप गाइड।",
+   "image": "https://india-ai-tools.pages.dev/img/dukaan-ke-liye-muft-offline-gst-billing-software-hi.jpg",
    "date_published": "2026-12-11T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "ai-tools",
     "ai-tools-github"
    ]
   },
   {
-   "id": "https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-guide.html",
-   "url": "https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-guide.html",
-   "title": "\"ChatGPT jaise AI tools: Bharat ke students aur chhote business ke liye poori guide\"",
-   "summary": "Learn which AI tools like ChatGPT suit Indian students and small businesses, how to pick one, free options, and safe use tips.",
-   "image": "https://india-ai-tools.pages.dev/img/ai-tools-like-chatgpt-india-guide.jpg",
+   "id": "https://india-ai-tools.pages.dev/hi/chatgpt-jaise-ai-tools-hindi-guide.html",
+   "url": "https://india-ai-tools.pages.dev/hi/chatgpt-jaise-ai-tools-hindi-guide.html",
+   "title": "\"ChatGPT जैसे AI टूल्स: छात्रों और छोटे कारोबार के लिए पूरी गाइड\"",
+   "summary": "ChatGPT जैसे AI टूल्स कैसे चुनें, मुफ्त विकल्प कौन से हैं और भारत में इन्हें सुरक्षित तरीके से कैसे इस्तेमाल करें, यह सरल भाषा में समझें।",
+   "image": "https://india-ai-tools.pages.dev/img/chatgpt-jaise-ai-tools-hindi-guide-hi.jpg",
    "date_published": "2026-12-10T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "ai-tools",
     "ai-tools-github"
    ]
   },
   {
-   "id": "https://india-ai-tools.pages.dev/presentations-ai-tools.html",
-   "url": "https://india-ai-tools.pages.dev/presentations-ai-tools.html",
-   "title": "\"Free AI Tools for Presentations and Posters (That Actually Work)\"",
-   "summary": "\"Make decent presentations and posters free with AI help — tools, a simple workflow, and honest limits for students and creators.\"",
-   "image": "https://india-ai-tools.pages.dev/img/presentations-ai-tools.jpg",
+   "id": "https://india-ai-tools.pages.dev/hi/presentation-poster-ai-tools.html",
+   "url": "https://india-ai-tools.pages.dev/hi/presentation-poster-ai-tools.html",
+   "title": "\"प्रेजेंटेशन और पोस्टर के लिए मुफ़्त AI टूल — सच में काम करने वाला तरीका\"",
+   "summary": "\"बिना पैसे के अच्छे प्रेजेंटेशन और पोस्टर बनाइए — दो उपयोगी टूल, पाँच मिनट का तरीका, और ईमानदार सीमाएँ।\"",
+   "image": "https://india-ai-tools.pages.dev/img/presentation-poster-ai-tools-hi.jpg",
    "date_published": "2026-12-08T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "ai-tools",
     "ai-tools-github"
    ]
   },
   {
-   "id": "https://india-ai-tools.pages.dev/free-ai-tools-students.html",
-   "url": "https://india-ai-tools.pages.dev/free-ai-tools-students.html",
-   "title": "\"Free AI Tools Indian Students Can Actually Use Without Paying\"",
-   "summary": "\"A practical, honest list of free AI tools for study, notes, revision and projects — what is genuinely free, and where the limits are.\"",
-   "image": "https://india-ai-tools.pages.dev/img/free-ai-tools-students.jpg",
+   "id": "https://india-ai-tools.pages.dev/hi/free-ai-tools-students.html",
+   "url": "https://india-ai-tools.pages.dev/hi/free-ai-tools-students.html",
+   "title": "\"भारत के छात्रों के लिए मुफ़्त AI टूल — सच में काम करने वाली सूची\"",
+   "summary": "\"पढ़ाई, नोट्स और रिवीज़न के लिए सच में मुफ़्त AI टूल — क्या वाकई मुफ़्त है, कहाँ सीमा है, और कैसे सबसे अच्छा उत्तर मिलेगा।\"",
+   "image": "https://india-ai-tools.pages.dev/img/free-ai-tools-students-hi.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "ai-tools",
     "ai-tools-github"
    ]
   },
   {
-   "id": "https://india-ai-tools.pages.dev/chatgpt-gemini-copilot-students.html",
-   "url": "https://india-ai-tools.pages.dev/chatgpt-gemini-copilot-students.html",
-   "title": "\"ChatGPT, Gemini or Copilot: Which Free Plan Fits Students?\"",
-   "summary": "\"Three famous AI assistants compared for students — strengths, free-tier reality checks, and how to pick in five minutes.\"",
-   "image": "https://india-ai-tools.pages.dev/img/chatgpt-gemini-copilot-students.jpg",
+   "id": "https://india-ai-tools.pages.dev/hi/pariksha-ke-liye-ai-tools.html",
+   "url": "https://india-ai-tools.pages.dev/hi/pariksha-ke-liye-ai-tools.html",
+   "title": "\"परीक्षा की तैयारी के लिए मुफ़्त AI टूल — नोट्स, MCQ और रिवीज़न\"",
+   "summary": "\"परीक्षा की तैयारी में मुफ़्त AI टूल का सही इस्तेमाल — नोट्स बनाना, MCQ अभ्यास और रिवीज़न प्लान, बिना नकल किए सीखने का तरीका।\"",
+   "image": "https://india-ai-tools.pages.dev/img/pariksha-ke-liye-ai-tools-hi.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
+   "language": "hi",
    "tags": [
     "ai-tools",
     "ai-tools-github"
