@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["GitHub Sponsors Took a $1k Fee on a $1k Donation: What Happened and How to Check Yours"](https://usa-ai-tools.pages.dev/github-sponsors-fee-bug-1k-donation-explained.html): A reported GitHub Sponsors bug appeared to take a $1k fee on a $1k donation, and here is how to check your own payouts and records.
 - ["Musk AI Data Center Pollution Visible From Space: What 69 Turbines and 19x the Limit Mean"](https://usa-ai-tools.pages.dev/musk-ai-data-center-pollution-visible-from-space.html): Reported - 69 portable gas turbines at a Musk-linked AI data center in Mississippi emit 19x the permitted nitrogen dioxide rate.
 - ["Run a Local AI Chatbot on an Old Laptop in 15 Minutes"](https://usa-ai-tools.pages.dev/local-ai-old-laptop.html): "Run a private AI chatbot on a modest laptop with Ollama — install steps, model sizes, and honest speed expectations."
 - ["Ollama vs LM Studio: Running AI Models on Your Own Computer"](https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html): "Two popular ways to run AI models locally compared honestly — command line vs friendly app, plus who each one suits best."

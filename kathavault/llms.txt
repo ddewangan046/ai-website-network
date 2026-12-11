@@ -4,6 +4,8 @@ Original Hindi aur English suspense kahaniyan aur comics.
 
 Site: https://india-stories.pages.dev/
 
+- ["आधी रात की घोषणा: प्लेटफ़ॉर्म चार"](https://india-stories.pages.dev/hi/aadhi-raat-ki-ghoshana-platform-chaar.html): मोहनपुर स्टेशन पर आधी रात को एक ऐसी ट्रेन की घोषणा होती है जो रिकॉर्ड में नहीं, और चाय वाले रमेश को सवार होने का फैसला लेना है।
+- ["The Midnight Announcement on Platform Four"](https://india-stories.pages.dev/midnight-announcement-platform-four.html): A tea seller on Mohanpur platform four hears a midnight announcement for a train that does not exist and must decide whether to board.
 - ["पहाड़ी सुरंग से पहले आख़िरी चाय की टपरी"](https://india-stories.pages.dev/hi/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri.html): रात की पाली में चाय बेचने वाले रमेश को हर आधी रात एक ही चुप ट्रक दिखता है, और एक कप चाय के साथ सच सामने आता है।
 - ["The Last Tea Stall Before the Mountain Tunnel"](https://india-stories.pages.dev/the-last-tea-stall-before-the-mountain-tunnel.html): A night-shift tea seller on a Himachal highway notices the same silent truck stopping at his stall every midnight, and one cup of chai reveals why.
 - ["खोई हुई गलियों का नक्शा बनाने वाला"](https://india-stories.pages.dev/hi/khoi-galiyon-ka-naksha.html): "एक बुज़ुर्ग़ नक्शा-नवीस ऐसी गलियों के नक्शे बनाता है जो असल में हैं ही नहीं — एक रात उसका अपना रास्ता काग़ज़ पर उतर आता है।"
