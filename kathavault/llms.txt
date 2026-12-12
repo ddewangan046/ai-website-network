@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["प्लेटफॉर्म चार पर आधी रात का ऐलान"](https://india-stories.pages.dev/hi/platform-chaar-aadhi-raat-ka-elaan.html): रात 12 बजे प्लेटफॉर्म चार पर एक ऐसी ट्रेन का ऐलान होता है जो टाइमटेबल में नहीं है, और उसमें स्टेशन मास्टर को अपना ही नाम सुनाई देता है।
+- ["The Train Nobody Scheduled"](https://india-stories.pages.dev/the-train-nobody-scheduled-platform-four.html): Raat 12 baje platform chaar par ek aisi train ka announcement hota hai jo timetable mein nahi, aur usme stationmaster ko apna naam sunai deta hai.
 - ["आधी रात की घोषणा: प्लेटफ़ॉर्म चार"](https://india-stories.pages.dev/hi/aadhi-raat-ki-ghoshana-platform-chaar.html): मोहनपुर स्टेशन पर आधी रात को एक ऐसी ट्रेन की घोषणा होती है जो रिकॉर्ड में नहीं, और चाय वाले रमेश को सवार होने का फैसला लेना है।
 - ["The Midnight Announcement on Platform Four"](https://india-stories.pages.dev/midnight-announcement-platform-four.html): A tea seller on Mohanpur platform four hears a midnight announcement for a train that does not exist and must decide whether to board.
 - ["पहाड़ी सुरंग से पहले आख़िरी चाय की टपरी"](https://india-stories.pages.dev/hi/pahadi-surang-se-pehle-aakhiri-chai-ki-tapri.html): रात की पाली में चाय बेचने वाले रमेश को हर आधी रात एक ही चुप ट्रक दिखता है, और एक कप चाय के साथ सच सामने आता है।

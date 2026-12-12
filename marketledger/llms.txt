@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Market Holidays in 2026: US Stock Exchange Closures Explained"](https://usa-discover.pages.dev/market-holiday-2026-us-trading-calendar.html): The 2026 US stock market holiday dates for NYSE and Nasdaq, plus how closures affect trades, settlement and your investing plans.
 - ["Market Holidays in 2026: Which US Days the Stock Market Is Closed"](https://usa-discover.pages.dev/stock-market-holidays-2026.html): Learn which US stock market holidays fall in 2026, how closures affect trades, and where to confirm exact dates before investing.
 - ["The AI Drag on the Stock Market Is Worse Than It Looks"](https://usa-discover.pages.dev/ai-drag-stock-market-explained.html): Why AI-related shifts can weigh on the broader US stock market, how index concentration hides it, and what everyday investors can check before reacting
 - ["Dividends Explained: Getting Paid to Hold Shares"](https://usa-discover.pages.dev/dividends-explained.html): "What a dividend is, why some companies pay them and others never do, and the traps beginners should know before chasing yield."

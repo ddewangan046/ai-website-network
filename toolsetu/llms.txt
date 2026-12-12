@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["ChatGPT जैसे AI टूल्स: भारत में मुफ़्त और ओपन-सोर्स विकल्प कैसे चुनें"](https://india-ai-tools.pages.dev/hi/chatgpt-jaise-ai-tools-bharat-free-open-source-2026.html): ChatGPT जैसे AI टूल्स की सीधी सूची, काम के हिसाब से सही टूल कैसे चुनें, और मुफ़्त या ओपन-सोर्स विकल्प जो छात्रों के काम आएँ।
+- ["ChatGPT jaise AI tools: India ke liye free aur open-source options kaise chunein"](https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-free-open-source-2026.html): ChatGPT jaise AI tools ki simple list, kaam ke hisaab se kaise chunein, aur free ya open-source options jo Indian students ke kaam aaye.
 - ["दुकान के लिए मुफ़्त ऑफ़लाइन GST बिलिंग सॉफ्टवेयर — बिना सालाना फीस के"](https://india-ai-tools.pages.dev/hi/dukaan-ke-liye-muft-offline-gst-billing-software.html): हर साल बिलिंग सॉफ्टवेयर रिन्यूअल के पैसे बचाएं — भारतीय दुकानों के लिए मुफ़्त ओपन-सोर्स ऑफ़लाइन GST बिलिंग सॉफ्टवेयर के फीचर्स और सेटअप गाइड।
 - ["Free Offline GST Billing Software for Indian Shops (₹0 Yearly Fee)"](https://india-ai-tools.pages.dev/free-offline-gst-billing-software-indian-shops.html): Stop paying yearly billing subscriptions — learn how Indian shops can run free MIT open-source offline GST billing on Windows or Linux with local data privacy.
 - ["ChatGPT जैसे AI टूल्स: छात्रों और छोटे कारोबार के लिए पूरी गाइड"](https://india-ai-tools.pages.dev/hi/chatgpt-jaise-ai-tools-hindi-guide.html): ChatGPT जैसे AI टूल्स कैसे चुनें, मुफ्त विकल्प कौन से हैं और भारत में इन्हें सुरक्षित तरीके से कैसे इस्तेमाल करें, यह सरल भाषा में समझें।
