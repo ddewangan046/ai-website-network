@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["भारतीय भाषाओं के लिए मुफ्त AI वॉइस और ट्रांसलेशन टूल्स 2026"](https://india-ai-tools.pages.dev/hi/bharatiya-bhashaon-ke-liye-muft-ai-voice-translation-tools.html): हिंदी, मराठी, तमिल और अन्य भारतीय भाषाओं में मुफ्त AI अनुवाद, वॉइस और सबटाइटल बनाने के लिए भाषिणी, AI4Bharat और Whisper जैसे खुले टूल्स की जानकारी।
+- ["Free AI Voice and Translation Tools for Indian Regional Languages"](https://india-ai-tools.pages.dev/free-ai-voice-translation-tools-indian-languages.html): Discover genuinely free open-source AI speech recognition, voice synthesis, and Indian language translation platforms like Bhashini, IndicTrans2, and Whisper.
 - ["ChatGPT जैसे AI टूल्स: भारत में मुफ़्त और ओपन-सोर्स विकल्प कैसे चुनें"](https://india-ai-tools.pages.dev/hi/chatgpt-jaise-ai-tools-bharat-free-open-source-2026.html): ChatGPT जैसे AI टूल्स की सीधी सूची, काम के हिसाब से सही टूल कैसे चुनें, और मुफ़्त या ओपन-सोर्स विकल्प जो छात्रों के काम आएँ।
 - ["ChatGPT jaise AI tools: India ke liye free aur open-source options kaise chunein"](https://india-ai-tools.pages.dev/ai-tools-like-chatgpt-india-free-open-source-2026.html): ChatGPT jaise AI tools ki simple list, kaam ke hisaab se kaise chunein, aur free ya open-source options jo Indian students ke kaam aaye.
 - ["दुकान के लिए मुफ़्त ऑफ़लाइन GST बिलिंग सॉफ्टवेयर — बिना सालाना फीस के"](https://india-ai-tools.pages.dev/hi/dukaan-ke-liye-muft-offline-gst-billing-software.html): हर साल बिलिंग सॉफ्टवेयर रिन्यूअल के पैसे बचाएं — भारतीय दुकानों के लिए मुफ़्त ओपन-सोर्स ऑफ़लाइन GST बिलिंग सॉफ्टवेयर के फीचर्स और सेटअप गाइड।

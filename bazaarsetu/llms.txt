@@ -4,6 +4,8 @@
 
 Site: https://india-discover.pages.dev/
 
+- ["भारत में डायरेक्ट बनाम रेगुलर म्यूचुअल फंड — सही अंतर और रिटर्न का गणित"](https://india-discover.pages.dev/hi/direct-aur-regular-mutual-fund-mein-antar-hindi.html): डायरेक्ट और रेगुलर म्यूचुअल फंड में एक्सपेंस रेशियो, एजेंट कमीशन, NAV और 15 साल की ₹10,000 SIP पर पड़ने वाले असली अंतर को सरल भाषा में समझें।
+- ["Direct vs Regular Mutual Funds in India Explained With Clear Math"](https://india-discover.pages.dev/direct-vs-regular-mutual-funds-india-explained.html): Understand how Direct and Regular mutual fund plans differ in expense ratio, distributor commission, NAV growth, and 15-year rupee returns in India.
 - ["भारतीय शेयर बाज़ार का समय: कब खुलता है और कब बंद होता है"](https://india-discover.pages.dev/hi/share-bazaar-samay-kab-khulta-hai.html): एनएसई और बीएसई सोमवार से शुक्रवार सुबह से दोपहर तक कारोबार करते हैं, और उसके आसपास प्री-ओपन व क्लोजिंग सेशन भी होते हैं।
 - ["Indian Stock Market Timings: Kab Khulta Hai, Kab Band Hota Hai"](https://india-discover.pages.dev/stock-market-india-timings-explained.html): NSE and BSE trade Monday to Friday in the morning-to-afternoon window, with pre-open and closing sessions around the core trading hours.
 - ["भारतीय शेयर बाज़ार का समय: कब खुलता और कब बंद होता है"](https://india-discover.pages.dev/hi/bharatiya-share-bazaar-samay-guide.html): भारतीय शेयर बाज़ार सोमवार से शुक्रवार सुबह 9 बजकर 15 मिनट से दोपहर 3 बजकर 30 मिनट (IST) तक खुला रहता है, छुट्टी के दिन बंद रहता है।
