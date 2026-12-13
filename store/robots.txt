@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai-business-os-store.pages.dev/sitemap.xml
