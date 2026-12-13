@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-last-light-at-gull-point.html",
+   "url": "https://usa-stories.pages.dev/the-last-light-at-gull-point.html",
+   "title": "\"The Last Light at Gull Point\"",
+   "summary": "A Maine lighthouse keeper finds a logbook entry in her own handwriting, dated for next week, and must decide whether to trust it.",
+   "image": "https://usa-stories.pages.dev/img/the-last-light-at-gull-point.jpg",
+   "date_published": "2026-12-13T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-apartment-key-that-opened-floor-thirteen.html",
    "url": "https://usa-stories.pages.dev/the-apartment-key-that-opened-floor-thirteen.html",
    "title": "\"The Apartment Key That Opened Floor Thirteen\"",
