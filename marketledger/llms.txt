@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["S&P 500 Index Fund Explained for US Investors"](https://usa-discover.pages.dev/sp-500-index-fund-explained.html): Learn what an S&P 500 index fund holds, how it tracks the market, and what to check before you invest in one.
 - ["How Expense Ratios Quietly Change Long-Term US Index Returns"](https://usa-discover.pages.dev/how-expense-ratios-change-long-term-index-returns.html): Understand how annual fund expense ratios compound over decades and how even small fee differences shape long-term index portfolio growth.
 - ["Market Holidays in 2026: US Stock Exchange Closures Explained"](https://usa-discover.pages.dev/market-holiday-2026-us-trading-calendar.html): The 2026 US stock market holiday dates for NYSE and Nasdaq, plus how closures affect trades, settlement and your investing plans.
 - ["Market Holidays in 2026: Which US Days the Stock Market Is Closed"](https://usa-discover.pages.dev/stock-market-holidays-2026.html): Learn which US stock market holidays fall in 2026, how closures affect trades, and where to confirm exact dates before investing.

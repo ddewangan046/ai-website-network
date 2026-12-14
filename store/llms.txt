@@ -2,5 +2,7 @@
 Storefront URL: https://ai-business-os-store.pages.dev/
 
 ## Available Digital Kits
+- [Shopkeeper GST Profit & Margin Tracker + Festival Offer Kit](https://ai-business-os-store.pages.dev/previews/prd_eb6dd7ba1c.html) — IN (INR 299)
+- [US AI Automation Agency Client Onboarding & SOP Vault](https://ai-business-os-store.pages.dev/previews/prd_45b0a69343.html) — US (USD 29)
 - [Indian Clinic & Dental WhatsApp Follow-Up + Billing Kit](https://ai-business-os-store.pages.dev/previews/prd_b9e307d456.html) — IN (INR 399)
 - [US Solo Founder Micro-SaaS Pricing & Churn Audit Kit](https://ai-business-os-store.pages.dev/previews/prd_6788a9eb81.html) — US (USD 19)

@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-discover.pages.dev/sp-500-index-fund-explained.html",
+   "url": "https://usa-discover.pages.dev/sp-500-index-fund-explained.html",
+   "title": "\"S&P 500 Index Fund Explained for US Investors\"",
+   "summary": "Learn what an S&P 500 index fund holds, how it tracks the market, and what to check before you invest in one.",
+   "image": "https://usa-discover.pages.dev/img/sp-500-index-fund-explained.jpg",
+   "date_published": "2026-12-14T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
    "id": "https://usa-discover.pages.dev/how-expense-ratios-change-long-term-index-returns.html",
    "url": "https://usa-discover.pages.dev/how-expense-ratios-change-long-term-index-returns.html",
    "title": "\"How Expense Ratios Quietly Change Long-Term US Index Returns\"",
