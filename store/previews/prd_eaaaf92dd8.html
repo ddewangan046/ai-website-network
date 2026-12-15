@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Creator Sponsorship Rate Card &amp; Media Kit Calculator — Interactive Kit v1.0.0</title>
+<style>
+  :root{--bg:#091020;--card:#121d38;--line:#26396b;--txt:#eef2ff;--muted:#9fb1da;--acc:#4f7dff;--good:#22d3a5;--gold:#f4ca68}
+  *{box-sizing:border-box}body{margin:0;padding:18px;font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto}.hero{background:linear-gradient(135deg,#15254a,#0c152b);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:14px}
+  .badge{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(244,202,104,.14);color:var(--gold);font-size:12px;font-weight:800;border:1px solid rgba(244,202,104,.35)}
+  h1{margin:10px 0 6px;font-size:24px}h2{margin:0 0 8px;font-size:16px;color:var(--gold)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}label{font-size:12px;color:var(--muted);display:block;margin-bottom:4px}
+  input{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#091020;color:#fff;font-size:15px}
+  .res{margin-top:12px;padding:12px;border-radius:12px;background:rgba(34,211,165,.12);border:1px solid rgba(34,211,165,.35);font-weight:800;color:#b6ffe9}
+  ul{margin:0;padding-left:20px}li{margin-bottom:6px}
+  @media print{body{background:#fff;color:#000}.box,.hero{border-color:#ccc;background:#fff}}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="badge">US COMMERCIAL TOOLKIT · v1.0.0 · USD 15 EDITION</span>
+    <h1>US Creator Sponsorship Rate Card &amp; Media Kit Calculator</h1>
+    <p style="color:var(--muted);margin:0">Sponsor pricing formulas (CPM + usage rights + whitelisting add-ons), cold pitch templates, and deliverable tracker for YouTubers.</p>
+  </div>
+  <div class="box">
+    <h2>Interactive Deal &amp; Margin Calculator (Print-Ready / Offline)</h2>
+    <div class="grid">
+      <div><label>Unit Price ($)</label><input id="p" type="number" value="199" oninput="calc()"></div>
+      <div><label>Monthly Buyers / Clients</label><input id="q" type="number" value="10" oninput="calc()"></div>
+      <div><label>Tax / GST %</label><input id="t" type="number" value="0" oninput="calc()"></div>
+      <div><label>Tool / Ad Expense ($)</label><input id="e" type="number" value="0" oninput="calc()"></div>
+    </div>
+    <div class="res" id="out">Gross: $1,990.00</div>
+  </div>
+  <section class='box'><h2>Monetize Small &amp; Mid-Size Channels</h2><ul><li>Stop quoting flat $100 shoutouts — calculate usage rights, exclusivity windows, and bundle upsells cleanly.</li></ul></section>
+  <div style="text-align:center;color:var(--muted);font-size:12px;margin-top:16px">
+    Editable pack includes: preview.html • cover_canva.svg • guide.pdf • handbook.docx • tracker.xlsx
+  </div>
+</div>
+<script>
+function calc(){
+  var p=+document.getElementById('p').value||0, q=+document.getElementById('q').value||0;
+  var t=+document.getElementById('t').value||0, e=+document.getElementById('e').value||0;
+  var sub=p*q, tax=sub*(t/100), net=sub-e;
+  document.getElementById('out').textContent='Net Revenue: $'+net.toFixed(2)+' | Tax ('+t+'%): $'+tax.toFixed(2)+' | Total Billed: $'+(sub+tax).toFixed(2);
+}
+calc();
+</script>
+</body></html>

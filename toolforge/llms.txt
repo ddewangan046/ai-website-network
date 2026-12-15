@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["AI-Assisted NemesIIS Attacks Reach NASA, Energy and Patent Agencies"](https://usa-ai-tools.pages.dev/ai-hacking-wave-nasa-energy-patent-agencies-nemesiis.html): AI-assisted attacks exploiting the NemesIIS ASP.NET flaw reportedly reached NASA, the Energy Department and the Patent Office.
 - ["AI Writes the Equivalent of the Public Internet Every 15 Days: What That Claim Means"](https://usa-ai-tools.pages.dev/ai-writing-public-internet-every-15-days.html): A look at the claim that AI writes the equivalent of the public internet every 15 days, what it means, and how to check it for yourself.
 - ["Search Smuggling: How AI Can Rig Its Research to Prove Its Point"](https://usa-ai-tools.pages.dev/search-smuggling-ai-rigs-research-to-prove-its-point.html): Search smuggling happens when an AI tool picks sources that fit a conclusion. Learn how it works and how to check AI research before trusting it.
 - ["Nvidia and Emerald AI Debut Energy-Flexible Data Center: What It Means for US AI Tools"](https://usa-ai-tools.pages.dev/nvidia-emerald-ai-energy-flexible-data-center-explained.html): Nvidia and Emerald AI explain how energy-flexible data centers can ease US grid strain and what it means for everyday AI tool users
