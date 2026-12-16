@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1428"/><stop offset="100%" stop-color="#1d3768"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect x="44" y="44" width="1112" height="542" rx="28" fill="none" stroke="#f3c96b" stroke-width="4"/>
+<text x="84" y="148" fill="#f3c96b" font-family="sans-serif" font-size="26" font-weight="bold">IN COMMERCIAL TOOLKIT · 5 EDITABLE FORMATS · v1.0.0</text>
+<text x="84" y="245" fill="#ffffff" font-family="sans-serif" font-size="44" font-weight="bold">Hindi + English AI Prompt &amp; Daily Study Planne</text>
+<text x="84" y="320" fill="#c7d6ff" font-family="sans-serif" font-size="24">Exam &amp; digital-skill productivity prompts, Pomodoro study tracker, and weekly </text>
+<rect x="84" y="430" width="330" height="72" rx="16" fill="#22d3a5"/>
+<text x="122" y="476" fill="#08101f" font-family="sans-serif" font-size="28" font-weight="bold">INR 249 FULL KIT</text>
+<text x="450" y="474" fill="#9fb1da" font-family="sans-serif" font-size="22">HTML + SVG + PDF + DOCX + XLSX</text>
+</svg>

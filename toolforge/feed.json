@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-ai-tools.pages.dev/github-student-developer-pack-ai-tools-guide.html",
+   "url": "https://usa-ai-tools.pages.dev/github-student-developer-pack-ai-tools-guide.html",
+   "title": "\"GitHub Student Developer Pack for AI Builders: A Practical Guide for US Students\"",
+   "summary": "How US students can turn the GitHub Student Developer Pack into free AI tooling, cloud credits, and real portfolio projects.",
+   "image": "https://usa-ai-tools.pages.dev/img/github-student-developer-pack-ai-tools-guide.jpg",
+   "date_published": "2026-12-16T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
    "id": "https://usa-ai-tools.pages.dev/ai-hacking-wave-nasa-energy-patent-agencies-nemesiis.html",
    "url": "https://usa-ai-tools.pages.dev/ai-hacking-wave-nasa-energy-patent-agencies-nemesiis.html",
    "title": "\"AI-Assisted NemesIIS Attacks Reach NASA, Energy and Patent Agencies\"",

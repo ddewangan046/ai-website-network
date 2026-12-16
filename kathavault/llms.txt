@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["दो रुपये प्रति पन्ना"](https://india-stories.pages.dev/hi/do-rupaye-prati-panna.html): एक छोटे से कोचिंग कस्बे में दुकान चलाने वाले नीरज को वह स्कूली लड़का संदिग्ध लगने लगता है, जो रोज़ शाम वही रेलवे टाइमटेबल का पन्ना कॉपी करता है।
+- ["Two Rupees a Page"](https://india-stories.pages.dev/two-rupees-a-page.html): A photocopy shop owner in a small coaching town grows suspicious of a schoolboy who copies the same railway timetable page every evening.
 - ["कोटगढ़ मोड़ के नीचे की घंटी"](https://india-stories.pages.dev/hi/kotgarh-mod-ke-neeche-ki-ghanti.html): धुंध भरी पहाड़ी सड़क पर रात की साझा जीप, लाल कपड़े में लिपटी पीतल की घंटी और एक ऐसी पर्ची, जो बरसों पहले बनी थी। मीरा को सच का पता चलता है।
 - ["The Bell Below Kotgarh Curve"](https://india-stories.pages.dev/the-bell-below-kotgarh-curve.html): A night shared jeep on a fog-soaked hill road, a wrapped brass bell, and a fare receipt that should not exist. Meera learns the passenger was never really there.
 - ["चाँदनी चौक की पुरानी घड़ी दुकान"](https://india-stories.pages.dev/hi/chandni-chowk-ki-purani-ghadi-dukaan.html): चाँदनी चौक की संकरी गली में हरबंस लाल की दुकान की हर घड़ी सही चलती है सिवाय एक पीतल की दीवार घड़ी के जो शाम होते ही उल्टी घूमती है।

@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["एआई टूल्स से हिंदी गाना बनाना: शुरुआत से पूरा ट्रैक तैयार करने की गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-se-hindi-gaana-banane-guide.html): गीत लिखने से लेकर आवाज़ और मिक्सिंग तक, एआई टूल्स से हिंदी गाना बनाने का व्यावहारिक तरीका, मुफ़्त ओपन सोर्स विकल्पों के साथ।
+- ["AI Tools for Hindi Songs: From a Rough Idea to a Finished Track"](https://india-ai-tools.pages.dev/ai-tools-hindi-song-creation-guide.html): A practical guide to using AI tools to write, compose and voice Hindi songs, with free open source options and India specific tips.
 - ["AI Tools Kya Hai: Shuruaati Hindi Guide"](https://india-ai-tools.pages.dev/hi/ai-tools-kya-hai-shuruaati-guide.html): AI tools kya hote hain, kaise kaam karte hain aur Bharat ke students, dukaandaron aur freelancers inhe kaise istemal karein.
 - ["AI Tools Kya Hai: Beginners ke Liye Aasaan Hindi Guide"](https://india-ai-tools.pages.dev/ai-tools-kya-hai-beginners-guide.html): AI tools kya hote hain, kaise kaam karte hain aur Indian students, shopkeepers aur freelancers unhe kaise use kar sakte hain.
 - ["भारतीय भाषाओं के लिए मुफ्त AI वॉइस और ट्रांसलेशन टूल्स 2026"](https://india-ai-tools.pages.dev/hi/bharatiya-bhashaon-ke-liye-muft-ai-voice-translation-tools.html): हिंदी, मराठी, तमिल और अन्य भारतीय भाषाओं में मुफ्त AI अनुवाद, वॉइस और सबटाइटल बनाने के लिए भाषिणी, AI4Bharat और Whisper जैसे खुले टूल्स की जानकारी।

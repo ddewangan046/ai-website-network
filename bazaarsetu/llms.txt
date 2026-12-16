@@ -4,6 +4,8 @@
 
 Site: https://india-discover.pages.dev/
 
+- ["शेयर बाज़ार कितने बजे बंद होता है? भारतीय बाज़ार का समय समझें"](https://india-discover.pages.dev/hi/share-bazaar-kitne-baje-band-hota-hai-hindi.html): भारत में शेयर बाज़ार का सामान्य कारोबार 3 -30 बजे बंद होता है। NSE और BSE के सेशन, प्री-ओपन विंडो और आफ्टर-आवर्स ऑर्डर की जानकारी आसान भाषा में।
+- ["Share Bazaar Kitne Baje Band Hota Hai? Indian Market Timings Explained"](https://india-discover.pages.dev/share-bazaar-kitne-baje-band-hota-hai.html): India's share bazaar closes at 3 -30 pm IST on weekdays. A clear look at NSE and BSE session timings, the pre-open window and after-hours orders.
 - ["शेयर बाज़ार आज की खबर हिंदी में: भरोसेमंद स्रोत और सही तरीका"](https://india-discover.pages.dev/hi/share-bazar-aaj-ki-khabar-hindi-guide.html): शेयर बाज़ार की रोज़ की खबर हिंदी में पढ़ने का सही तरीका जानें, NSE, SEBI और AMFI जैसे भरोसेमंद स्रोत कैसे जांचें और टिप्स से क्यों बचें।
 - ["Share Bazar Today News in Hindi: Read Market Updates Without the Noise"](https://india-discover.pages.dev/share-bazar-today-news-hindi-guide.html): Learn how to read daily share bazar news in Hindi, verify official NSE, SEBI and AMFI updates, and avoid rumour-based trading tips.
 - ["भारत में डायरेक्ट बनाम रेगुलर म्यूचुअल फंड — सही अंतर और रिटर्न का गणित"](https://india-discover.pages.dev/hi/direct-aur-regular-mutual-fund-mein-antar-hindi.html): डायरेक्ट और रेगुलर म्यूचुअल फंड में एक्सपेंस रेशियो, एजेंट कमीशन, NAV और 15 साल की ₹10,000 SIP पर पड़ने वाले असली अंतर को सरल भाषा में समझें।
