@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["भारतीय छात्रों के लिए GitHub Student Developer Pack की व्यावहारिक गाइड"](https://india-ai-tools.pages.dev/hi/github-student-developer-pack-bharat-guide.html): भारतीय छात्रों के लिए गिटहब स्टूडेंट डेवलपर पैक की व्यावहारिक गाइड, वेरिफिकेशन से लेकर मुफ्त टूल्स के सही इस्तेमाल तक।
+- ["GitHub Student Developer Pack in India: A Practical Guide for Students"](https://india-ai-tools.pages.dev/github-student-developer-pack-india-guide.html): A practical India-focused guide to the GitHub Student Developer Pack, covering verification, free tools and smart use.
 - ["एआई टूल्स से हिंदी गाना बनाना: शुरुआत से पूरा ट्रैक तैयार करने की गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-se-hindi-gaana-banane-guide.html): गीत लिखने से लेकर आवाज़ और मिक्सिंग तक, एआई टूल्स से हिंदी गाना बनाने का व्यावहारिक तरीका, मुफ़्त ओपन सोर्स विकल्पों के साथ।
 - ["AI Tools for Hindi Songs: From a Rough Idea to a Finished Track"](https://india-ai-tools.pages.dev/ai-tools-hindi-song-creation-guide.html): A practical guide to using AI tools to write, compose and voice Hindi songs, with free open source options and India specific tips.
 - ["AI Tools Kya Hai: Shuruaati Hindi Guide"](https://india-ai-tools.pages.dev/hi/ai-tools-kya-hai-shuruaati-guide.html): AI tools kya hote hain, kaise kaam karte hain aur Bharat ke students, dukaandaron aur freelancers inhe kaise istemal karein.

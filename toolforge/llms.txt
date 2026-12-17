@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["Google's $1B FTC Settlement and School Opt-Outs for AI Mode, Explained"](https://usa-ai-tools.pages.dev/google-1b-ftc-settlement-school-ai-mode-opt-out.html): Google pays $1 billion and lets US schools opt out of AI Mode in an FTC settlement. Here is what the deal means for districts and AI tool builders.
 - ["GitHub Student Developer Pack for AI Builders: A Practical Guide for US Students"](https://usa-ai-tools.pages.dev/github-student-developer-pack-ai-tools-guide.html): How US students can turn the GitHub Student Developer Pack into free AI tooling, cloud credits, and real portfolio projects.
 - ["AI-Assisted NemesIIS Attacks Reach NASA, Energy and Patent Agencies"](https://usa-ai-tools.pages.dev/ai-hacking-wave-nasa-energy-patent-agencies-nemesiis.html): AI-assisted attacks exploiting the NemesIIS ASP.NET flaw reportedly reached NASA, the Energy Department and the Patent Office.
 - ["AI Writes the Equivalent of the Public Internet Every 15 Days: What That Claim Means"](https://usa-ai-tools.pages.dev/ai-writing-public-internet-every-15-days.html): A look at the claim that AI writes the equivalent of the public internet every 15 days, what it means, and how to check it for yourself.

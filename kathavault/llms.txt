@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["मेरे ही हाथ की लिखाई"](https://india-stories.pages.dev/hi/mere-hi-haath-ki-likhai.html): बरेठी जंक्शन के खोया-पाया दफ़्तर का नया क्लर्क रजिस्टर में अपनी ही लिखाई में वह पन्ना पाता है जिसमें तीन हफ़्ते बाद की घटना पहले से दर्ज है।
+- ["Written in My Own Hand"](https://india-stories.pages.dev/written-in-my-own-hand.html): A young clerk at a small-town railway lost property office finds an entry in the register in his own hand, dated three weeks ahead.
 - ["दो रुपये प्रति पन्ना"](https://india-stories.pages.dev/hi/do-rupaye-prati-panna.html): एक छोटे से कोचिंग कस्बे में दुकान चलाने वाले नीरज को वह स्कूली लड़का संदिग्ध लगने लगता है, जो रोज़ शाम वही रेलवे टाइमटेबल का पन्ना कॉपी करता है।
 - ["Two Rupees a Page"](https://india-stories.pages.dev/two-rupees-a-page.html): A photocopy shop owner in a small coaching town grows suspicious of a schoolboy who copies the same railway timetable page every evening.
 - ["कोटगढ़ मोड़ के नीचे की घंटी"](https://india-stories.pages.dev/hi/kotgarh-mod-ke-neeche-ki-ghanti.html): धुंध भरी पहाड़ी सड़क पर रात की साझा जीप, लाल कपड़े में लिपटी पीतल की घंटी और एक ऐसी पर्ची, जो बरसों पहले बनी थी। मीरा को सच का पता चलता है।

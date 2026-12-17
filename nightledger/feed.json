@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/closing-time-at-the-spur.html",
+   "url": "https://usa-stories.pages.dev/closing-time-at-the-spur.html",
+   "title": "\"Closing Time at the Spur\"",
+   "summary": "The Spur's last night open brings snow, a radio bulletin, and a stranger with a cut wrist who asks a waitress for four minutes.",
+   "image": "https://usa-stories.pages.dev/img/closing-time-at-the-spur.jpg",
+   "date_published": "2026-12-17T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-ledger-under-the-register.html",
    "url": "https://usa-stories.pages.dev/the-ledger-under-the-register.html",
    "title": "\"The Ledger Under the Register at Ruth's Roost\"",
