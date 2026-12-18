@@ -4,6 +4,8 @@
 
 Site: https://india-discover.pages.dev/
 
+- ["निफ्टी 50 चार्ट लाइव देखने और समझने की आसान गाइड"](https://india-discover.pages.dev/hi/nifty-50-chart-live-samajhne-ka-tarika.html): निफ्टी 50 का लाइव चार्ट कहाँ और कैसे देखें, उसे समझने के बुनियादी तरीके और रोज़ के निवेश फैसलों में उसका सही इस्तेमाल जानें।
+- ["Nifty 50 Live Chart: A Simple Guide for Indian Investors"](https://india-discover.pages.dev/nifty-50-live-chart-indian-investors.html): Learn how to read the Nifty 50 live chart on Indian platforms, understand index moves, and use it wisely for long-term investing.
 - ["निफ्टी 50 चार्ट लाइव: चार्ट पढ़ने की सरल हिंदी गाइड"](https://india-discover.pages.dev/hi/nifty-50-chart-live-hindi-guide.html): निफ्टी 50 का लाइव चार्ट कैसे पढ़ें, कैंडल और टाइमफ्रेम का क्या मतलब है, और भरोसेमंद जानकारी कहाँ से लें, इसकी सरल हिंदी गाइड।
 - ["Nifty 50 Chart Live: How to Read It Without Fooling Yourself"](https://india-discover.pages.dev/nifty-50-chart-live-guide.html): A practical guide to reading the live Nifty 50 chart in India, covering candles, timeframes, market hours and reliable places to follow the index.
 - ["शेयर बाज़ार कितने बजे बंद होता है? भारतीय बाज़ार का समय समझें"](https://india-discover.pages.dev/hi/share-bazaar-kitne-baje-band-hota-hai-hindi.html): भारत में शेयर बाज़ार का सामान्य कारोबार 3 -30 बजे बंद होता है। NSE और BSE के सेशन, प्री-ओपन विंडो और आफ्टर-आवर्स ऑर्डर की जानकारी आसान भाषा में।

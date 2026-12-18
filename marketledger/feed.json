@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-discover.pages.dev/remote-mcp-server-us-stock-data.html",
+   "url": "https://usa-discover.pages.dev/remote-mcp-server-us-stock-data.html",
+   "title": "\"What a Remote MCP Server for US Stock Data Actually Gives You\"",
+   "summary": "A remote MCP server lets AI assistants pull SEC insider trades, filings and stock screens. Here is what it does and where the limits are.",
+   "image": "https://usa-discover.pages.dev/img/remote-mcp-server-us-stock-data.jpg",
+   "date_published": "2026-12-18T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
    "id": "https://usa-discover.pages.dev/satellite-launch-market-crisis-fixes.html",
    "url": "https://usa-discover.pages.dev/satellite-launch-market-crisis-fixes.html",
    "title": "\"The Satellite Launch Market Is Broken. Here's How We Might Fix It\"",

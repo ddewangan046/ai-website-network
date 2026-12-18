@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["भलगढ़ से आखिरी बस"](https://india-stories.pages.dev/hi/bhalgarh-se-aakhri-bus.html): बीमा सर्वेयर भलगढ़ से आखिरी बस में एक मृत ड्राइवर का दावा जाँचने जाता है और स्टीयरिंग पर उसी आदमी का टैटू देखता है।
+- ["The Last Bus from Bhalgarh"](https://india-stories.pages.dev/the-last-bus-from-bhalgarh.html): An insurance surveyor rides the last bus from Bhalgarh to verify a driver's death and finds the dead man's tattoo on the wrist at the wheel.
 - ["मेरे ही हाथ की लिखाई"](https://india-stories.pages.dev/hi/mere-hi-haath-ki-likhai.html): बरेठी जंक्शन के खोया-पाया दफ़्तर का नया क्लर्क रजिस्टर में अपनी ही लिखाई में वह पन्ना पाता है जिसमें तीन हफ़्ते बाद की घटना पहले से दर्ज है।
 - ["Written in My Own Hand"](https://india-stories.pages.dev/written-in-my-own-hand.html): A young clerk at a small-town railway lost property office finds an entry in the register in his own hand, dated three weeks ahead.
 - ["दो रुपये प्रति पन्ना"](https://india-stories.pages.dev/hi/do-rupaye-prati-panna.html): एक छोटे से कोचिंग कस्बे में दुकान चलाने वाले नीरज को वह स्कूली लड़का संदिग्ध लगने लगता है, जो रोज़ शाम वही रेलवे टाइमटेबल का पन्ना कॉपी करता है।
