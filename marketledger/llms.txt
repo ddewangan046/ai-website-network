@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Compound Interest Explained Simply for Kids: How Small Savings Snowball"](https://usa-discover.pages.dev/compound-interest-explained-simply-for-kids.html): A kid-friendly guide to compound interest with simple dollar examples, how money grows over time, and safe places to learn more.
 - ["What a Remote MCP Server for US Stock Data Actually Gives You"](https://usa-discover.pages.dev/remote-mcp-server-us-stock-data.html): A remote MCP server lets AI assistants pull SEC insider trades, filings and stock screens. Here is what it does and where the limits are.
 - ["The Satellite Launch Market Is Broken. Here's How We Might Fix It"](https://usa-discover.pages.dev/satellite-launch-market-crisis-fixes.html): Satellites are piling up while rockets run short. Here is what could fix launch supply, and what investors should watch.
 - ["Shares to Buy Today: A Research-First Framework for US Investors"](https://usa-discover.pages.dev/shares-to-buy-today-framework.html): A practical, source-based framework for evaluating stocks today, from goals and diversification to research, costs, and risk.

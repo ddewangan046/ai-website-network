@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["मुफ्त AI फोटो एडिटर ऑनलाइन भारत में स्मार्ट और सुरक्षित तरीके"](https://india-ai-tools.pages.dev/hi/muft-ai-photo-editor-online-bharat-guide.html): भारतीय उपयोगकर्ताओं के लिए मुफ्त ऑनलाइन AI फोटो एडिटर की गाइड, जिसमें बैकग्राउंड रिमूवल, अपस्केलिंग, प्राइवेसी और सुरक्षित टूल चुनने के सुझाव हैं।
+- ["Free AI Photo Editor Online in India: Smart, Safe Ways to Edit Without Paying"](https://india-ai-tools.pages.dev/free-ai-photo-editor-online-india-smart-safe-guide.html): A practical guide to free AI photo editors online for Indian users, covering background removal, upscaling, privacy checks and safe tool choices.
 - ["भारत में मुफ़्त AI वीडियो जनरेटर: ₹0 में असल में क्या मिलता है"](https://india-ai-tools.pages.dev/hi/free-ai-video-generator-india-hindi-guide.html): भारतीय क्रिएटर्स के लिए मुफ़्त AI वीडियो जनरेटर की पूरी गाइड, जिसमें फ्री प्लान की सीमाएँ, ओपन सोर्स विकल्प और रील बनाने का आसान तरीका है।
 - ["Free AI Video Generators in India: What You Actually Get for ₹0"](https://india-ai-tools.pages.dev/free-ai-video-generator-india-guide.html): A practical guide to free AI video generators for Indian creators, covering free-tier limits, open source options and real workflows.
 - ["भारतीय छात्रों के लिए GitHub Student Developer Pack की व्यावहारिक गाइड"](https://india-ai-tools.pages.dev/hi/github-student-developer-pack-bharat-guide.html): भारतीय छात्रों के लिए गिटहब स्टूडेंट डेवलपर पैक की व्यावहारिक गाइड, वेरिफिकेशन से लेकर मुफ्त टूल्स के सही इस्तेमाल तक।

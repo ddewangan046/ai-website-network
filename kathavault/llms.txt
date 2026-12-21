@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["कंदारा का चौथा मोड़"](https://india-stories.pages.dev/hi/kandara-ka-chautha-mod.html): साझा टैक्सी में एक बुज़ुर्ग सुरंग से न गुज़रने की चेतावनी देता है। घंटों बाद एक जूनियर इंजीनियर को उसकी डायरी में अपने हस्ताक्षर मिलते हैं।
+- ["The Fourth Bend of Kandara"](https://india-stories.pages.dev/the-fourth-bend-of-kandara.html): A stranger in a shared taxi warns against the tunnel. Hours later, a junior engineer finds her own signature in his notebook.
 - ["भलगढ़ से आखिरी बस"](https://india-stories.pages.dev/hi/bhalgarh-se-aakhri-bus.html): बीमा सर्वेयर भलगढ़ से आखिरी बस में एक मृत ड्राइवर का दावा जाँचने जाता है और स्टीयरिंग पर उसी आदमी का टैटू देखता है।
 - ["The Last Bus from Bhalgarh"](https://india-stories.pages.dev/the-last-bus-from-bhalgarh.html): An insurance surveyor rides the last bus from Bhalgarh to verify a driver's death and finds the dead man's tattoo on the wrist at the wheel.
 - ["मेरे ही हाथ की लिखाई"](https://india-stories.pages.dev/hi/mere-hi-haath-ki-likhai.html): बरेठी जंक्शन के खोया-पाया दफ़्तर का नया क्लर्क रजिस्टर में अपनी ही लिखाई में वह पन्ना पाता है जिसमें तीन हफ़्ते बाद की घटना पहले से दर्ज है।

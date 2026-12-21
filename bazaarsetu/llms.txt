@@ -4,6 +4,8 @@
 
 Site: https://india-discover.pages.dev/
 
+- ["निफ्टी 50 चार्ट लाइव: भरोसेमंद स्रोत से इंडेक्स पढ़ने का तरीका"](https://india-discover.pages.dev/hi/nifty-50-chart-live-kaise-padhein.html): निफ्टी 50 का लाइव चार्ट NSE पर कैसे देखें, कैंडल कैसे पढ़ें और इंडेक्स की चाल तथा अपने फंड या ETF के दाम में क्या फर्क है, जानिए आसान भाषा में।
+- ["Nifty 50 Chart Live: Read the Index Without the Noise"](https://india-discover.pages.dev/nifty-50-chart-live-nse-reading-routine.html): Learn how to read a live Nifty 50 chart from NSE, separate index moves from fund prices and avoid noisy tips.
 - ["निफ्टी 50 चार्ट लाइव देखने और समझने की आसान गाइड"](https://india-discover.pages.dev/hi/nifty-50-chart-live-samajhne-ka-tarika.html): निफ्टी 50 का लाइव चार्ट कहाँ और कैसे देखें, उसे समझने के बुनियादी तरीके और रोज़ के निवेश फैसलों में उसका सही इस्तेमाल जानें।
 - ["Nifty 50 Live Chart: A Simple Guide for Indian Investors"](https://india-discover.pages.dev/nifty-50-live-chart-indian-investors.html): Learn how to read the Nifty 50 live chart on Indian platforms, understand index moves, and use it wisely for long-term investing.
 - ["निफ्टी 50 चार्ट लाइव: चार्ट पढ़ने की सरल हिंदी गाइड"](https://india-discover.pages.dev/hi/nifty-50-chart-live-hindi-guide.html): निफ्टी 50 का लाइव चार्ट कैसे पढ़ें, कैंडल और टाइमफ्रेम का क्या मतलब है, और भरोसेमंद जानकारी कहाँ से लें, इसकी सरल हिंदी गाइड।

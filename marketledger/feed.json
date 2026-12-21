@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-discover.pages.dev/compound-interest-explained-simply-for-kids.html",
+   "url": "https://usa-discover.pages.dev/compound-interest-explained-simply-for-kids.html",
+   "title": "\"Compound Interest Explained Simply for Kids: How Small Savings Snowball\"",
+   "summary": "A kid-friendly guide to compound interest with simple dollar examples, how money grows over time, and safe places to learn more.",
+   "image": "https://usa-discover.pages.dev/img/compound-interest-explained-simply-for-kids.jpg",
+   "date_published": "2026-12-21T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
    "id": "https://usa-discover.pages.dev/remote-mcp-server-us-stock-data.html",
    "url": "https://usa-discover.pages.dev/remote-mcp-server-us-stock-data.html",
    "title": "\"What a Remote MCP Server for US Stock Data Actually Gives You\"",

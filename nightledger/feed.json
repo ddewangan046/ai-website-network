@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-solstice-road-at-marrow-bay.html",
+   "url": "https://usa-stories.pages.dev/the-solstice-road-at-marrow-bay.html",
+   "title": "\"The Solstice Road at Marrow Bay\"",
+   "summary": "On the longest night of the year, a diner cook on the coast counts the cars that drive toward the lighthouse and never come back.",
+   "image": "https://usa-stories.pages.dev/img/the-solstice-road-at-marrow-bay.jpg",
+   "date_published": "2026-12-21T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-foghorn-that-answered-twice.html",
    "url": "https://usa-stories.pages.dev/the-foghorn-that-answered-twice.html",
    "title": "\"The Foghorn That Answered Twice\"",
