@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["Types of AI Tools: A Simple Guide for Indian Users"](https://india-ai-tools.pages.dev/types-of-ai-tools-india-guide.html): A clear guide to the main types of AI tools, with Indian examples, free options and practical ways to choose the right one.
+- ["AI टूल्स कितने प्रकार के होते हैं? भारतीय उपयोगकर्ताओं के लिए आसान गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-kitne-prakar-ke-hote-hain.html): AI टूल्स के मुख्य प्रकार, भारतीय उदाहरण, मुफ्त विकल्प और सही टूल चुनने का व्यावहारिक तरीका समझिए।
 - ["मुफ्त AI फोटो एडिटर ऑनलाइन भारत में स्मार्ट और सुरक्षित तरीके"](https://india-ai-tools.pages.dev/hi/muft-ai-photo-editor-online-bharat-guide.html): भारतीय उपयोगकर्ताओं के लिए मुफ्त ऑनलाइन AI फोटो एडिटर की गाइड, जिसमें बैकग्राउंड रिमूवल, अपस्केलिंग, प्राइवेसी और सुरक्षित टूल चुनने के सुझाव हैं।
 - ["Free AI Photo Editor Online in India: Smart, Safe Ways to Edit Without Paying"](https://india-ai-tools.pages.dev/free-ai-photo-editor-online-india-smart-safe-guide.html): A practical guide to free AI photo editors online for Indian users, covering background removal, upscaling, privacy checks and safe tool choices.
 - ["भारत में मुफ़्त AI वीडियो जनरेटर: ₹0 में असल में क्या मिलता है"](https://india-ai-tools.pages.dev/hi/free-ai-video-generator-india-hindi-guide.html): भारतीय क्रिएटर्स के लिए मुफ़्त AI वीडियो जनरेटर की पूरी गाइड, जिसमें फ्री प्लान की सीमाएँ, ओपन सोर्स विकल्प और रील बनाने का आसान तरीका है।
