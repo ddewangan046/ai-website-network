@@ -2,11 +2,5 @@
 Storefront URL: https://ai-business-os-store.pages.dev/
 
 ## Available Digital Kits
-- [Hindi + English AI Prompt & Daily Study Planner Bundle](https://ai-business-os-store.pages.dev/previews/prd_9079192d06.html) — IN (INR 249)
-- [US Local Service SEO & Google Business Profile Audit Pack](https://ai-business-os-store.pages.dev/previews/prd_7280887d37.html) — US (USD 24)
-- [India Freelancer Website Proposal & Retainer Closing Pack](https://ai-business-os-store.pages.dev/previews/prd_52d53460ad.html) — IN (INR 499)
-- [US Creator Sponsorship Rate Card & Media Kit Calculator](https://ai-business-os-store.pages.dev/previews/prd_eaaaf92dd8.html) — US (USD 15)
-- [Shopkeeper GST Profit & Margin Tracker + Festival Offer Kit](https://ai-business-os-store.pages.dev/previews/prd_eb6dd7ba1c.html) — IN (INR 299)
-- [US AI Automation Agency Client Onboarding & SOP Vault](https://ai-business-os-store.pages.dev/previews/prd_45b0a69343.html) — US (USD 29)
 - [Indian Clinic & Dental WhatsApp Follow-Up + Billing Kit](https://ai-business-os-store.pages.dev/previews/prd_b9e307d456.html) — IN (INR 399)
 - [US Solo Founder Micro-SaaS Pricing & Churn Audit Kit](https://ai-business-os-store.pages.dev/previews/prd_6788a9eb81.html) — US (USD 19)
