@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["Mistral Discovery: Frontier AI for Scientific Research"](https://usa-ai-tools.pages.dev/mistral-discovery-frontier-ai-scientific-research.html): Mistral Discovery makes cutting-edge frontier AI accessible to scientists across disciplines and research budgets.
 - ["Software Engineer Kaise Bane: A Practical US Career Guide"](https://usa-ai-tools.pages.dev/software-engineer-kaise-bane-career-guide.html): A practical US-focused guide on how to become a software engineer, covering skills, GitHub proof, and open AI tools you can use today.
 - ["Cancel Claude and Keep AI Research Open: A Practical US Guide"](https://usa-ai-tools.pages.dev/cancel-claude-keep-ai-research-open.html): A practical guide to the Cancel Claude campaign and how to redirect subscription dollars toward open AI research.
 - ["Lutnick Shifts Blame Over Nvidia AI Chip Sales as Senate Probe Widens"](https://usa-ai-tools.pages.dev/lutnick-nvidia-ai-chip-sales-senate-hearing.html): Commerce Secretary Howard Lutnick told senators the Megaspeed chip export delay was not his job, as Nvidia probes widen.
