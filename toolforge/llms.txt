@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["Cancelled Nvidia Orders Spark Glut in Secondhand AI Chip Market"](https://usa-ai-tools.pages.dev/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-m.html): Nvidia cancelled orders have flooded the secondhand AI chip market, affecting prices and availability for US developers and researchers.
 - ["Mistral Discovery: Frontier AI for Scientific Research"](https://usa-ai-tools.pages.dev/mistral-discovery-frontier-ai-scientific-research.html): Mistral Discovery makes cutting-edge frontier AI accessible to scientists across disciplines and research budgets.
 - ["Software Engineer Kaise Bane: A Practical US Career Guide"](https://usa-ai-tools.pages.dev/software-engineer-kaise-bane-career-guide.html): A practical US-focused guide on how to become a software engineer, covering skills, GitHub proof, and open AI tools you can use today.
 - ["Cancel Claude and Keep AI Research Open: A Practical US Guide"](https://usa-ai-tools.pages.dev/cancel-claude-keep-ai-research-open.html): A practical guide to the Cancel Claude campaign and how to redirect subscription dollars toward open AI research.
