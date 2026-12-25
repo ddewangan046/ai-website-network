@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["भारत में उपलब्ध AI टूल्स के प्रकार"](https://india-ai-tools.pages.dev/hi/types-of-ai-tools-india-hindi.html): भारत में छात्रों और पेशेवरों के लिए चलन में आने वाले विभिन्न AI टूल्स का पता लगाएं।
+- ["Types of AI Tools Available in India"](https://india-ai-tools.pages.dev/types-of-ai-tools-india.html): Explore different AI tools currently trending in India for students and professionals.
 - ["टूल्स कितने प्रकार के होते हैं?"](https://india-ai-tools.pages.dev/hi/types-of-ai-tools-hindi-guide.html): AI टूल्स तीन मुख्य श्रेणियों में बँटते हैं - जनरेटिव, कोडिंग और उत्पादकता। भारत के छात्रों और रचनाकारों के लिए खुले स्रोत विकल्प खोजें।
 - ["Tools Kitne Prakar Ke Hote Hain? (Types of AI Tools)"](https://india-ai-tools.pages.dev/types-of-ai-tools-hindi-hindi-guide.html): AI tools divided into generative, coding, and productivity categories. Explore open-source options and Indian platforms for students and creators.
 - ["भारतीय छात्रों के लिए जानें एआई टूल्स के प्रकार"](https://india-ai-tools.pages.dev/hi/types-of-ai-tools-hindi.html): भारतीय छात्रों के लिए उपयोगी एआई टूल्स के प्रकार जानें भारतीय छात्रों के लिए जानें एआई टूल्स के प्रकार — सरल उदाहरण और सही जानकारी के साथ पूरा लेख।

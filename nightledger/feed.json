@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-lanterns-promise.html",
+   "url": "https://usa-stories.pages.dev/the-lanterns-promise.html",
+   "title": "\"The Lantern's Promise\"",
+   "summary": "Christmas Eve at a deserted lighthouse spirals into psychological suspense as a keeper confronts a repeating mistake.",
+   "image": "https://usa-stories.pages.dev/img/the-lanterns-promise.jpg",
+   "date_published": "2026-12-25T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-fogkeepers-vigil.html",
    "url": "https://usa-stories.pages.dev/the-fogkeepers-vigil.html",
    "title": "\"The Fogkeeper's Vigil\"",
