@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["प्लेटफ़ॉर्म चार की आधी रात की ट्रेन"](https://india-stories.pages.dev/hi/platform-four-ki-adhik-rat-ki-train.html): एक संदिग्ध यात्री और देर हुई ट्रेन एक शांत दिसंबर रात में तनाव पैदा करती है।
+- ["Platform Four's Midnight Train"](https://india-stories.pages.dev/platform-fours-midnight-train.html): A suspicious traveler and a delayed train create tension on a quiet December night.
 - ["प्लेटफॉर्म चार का आधी रात का राज"](https://india-stories.pages.dev/hi/platform-four-ki-aadhi-raat-ka-raaj.html): प्लेटफॉर्म चार पर एक यात्री रहस्यमयी ढंग से गायब हो जाता है।
 - ["Platform Four's Midnight Secret"](https://india-stories.pages.dev/platform-fours-midnight-secret.html): An eerie wait at platform four reveals a passenger who vanished before the train arrived.
 - ["वह मुसाफ़िर जो मेरे पिता को जानता था"](https://india-stories.pages.dev/hi/wo-musafir-jo-mere-pita-ko-janta-tha.html): धुंध भरी पहाड़ी सड़क पर एक अजनबी दावा करता है कि वह मीरा के पिता को जानता था। मगर उसके पिता को गुज़रे ग्यारह साल हो चुके हैं।
