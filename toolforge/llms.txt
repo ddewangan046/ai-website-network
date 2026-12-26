@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["Understanding LLM Full Form: What It Means in Modern AI"](https://usa-ai-tools.pages.dev/llm-full-form-ai-explained.html): Explore the LLM full form in AI, uncovering large language model architecture, training methods, and real-world tools on GitHub and Hugging Face.
 - ["Jensen Huang Announces Nvidia's Pivot to Frontier AI Model Development"](https://usa-ai-tools.pages.dev/jensen-huang-nvidia-frontier-ai-model-company.html): Jensen Huang reveals Nvidia's strategic shift toward becoming a leading frontier AI model company, challenging the boundaries of generative intelligence.
 - ["Cancelled Nvidia Orders Spark Glut in Secondhand AI Chip Market"](https://usa-ai-tools.pages.dev/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-m.html): Nvidia cancelled orders have flooded the secondhand AI chip market, affecting prices and availability for US developers and researchers.
 - ["Mistral Discovery: Frontier AI for Scientific Research"](https://usa-ai-tools.pages.dev/mistral-discovery-frontier-ai-scientific-research.html): Mistral Discovery makes cutting-edge frontier AI accessible to scientists across disciplines and research budgets.

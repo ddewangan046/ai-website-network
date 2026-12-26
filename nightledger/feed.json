@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-keepers-shift.html",
+   "url": "https://usa-stories.pages.dev/the-keepers-shift.html",
+   "title": "\"The Keeper's Shift\"",
+   "summary": "A lighthouse keeper confronts a mysterious signal during the longest night of the year",
+   "image": "https://usa-stories.pages.dev/img/the-keepers-shift.jpg",
+   "date_published": "2026-12-26T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-lanterns-promise.html",
    "url": "https://usa-stories.pages.dev/the-lanterns-promise.html",
    "title": "\"The Lantern's Promise\"",
@@ -260,19 +273,6 @@
    "language": "en",
    "tags": [
     "horror",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-clockmakers-final-hour.html",
-   "url": "https://usa-stories.pages.dev/the-clockmakers-final-hour.html",
-   "title": "\"The Clockmaker's Final Hour\"",
-   "summary": "\"Every clock in the clockmaker's shop stops at the same minute. He insists it is the only honest time. A mystery story.\"",
-   "image": "https://usa-stories.pages.dev/img/the-clockmakers-final-hour.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "mystery",
     "stories-comics-suspense"
    ]
   }

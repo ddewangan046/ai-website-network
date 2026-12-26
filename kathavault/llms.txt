@@ -4,6 +4,8 @@
 
 Site: https://india-stories.pages.dev/
 
+- ["घड़ी टॉवर का मौन रहस्य"](https://india-stories.pages.dev/hi/ghadi-tower-ka-mun-rahasya.html): एक अकेला यात्री रात्रि के खाली प्लेटफॉर्म पर इंतजार कर रहा है, लेकिन स्टेशन की घड़ी ऐसी समय बताती है जो कभी अस्तित्व में नहीं थी।
+- ["Clock Tower's Silent Secret"](https://india-stories.pages.dev/clock-towers-silent-secret.html): A lone traveler waits at an empty midnight platform, but the station clock tells a time that never existed.
 - ["प्लेटफ़ॉर्म चार की आधी रात की ट्रेन"](https://india-stories.pages.dev/hi/platform-four-ki-adhik-rat-ki-train.html): एक संदिग्ध यात्री और देर हुई ट्रेन एक शांत दिसंबर रात में तनाव पैदा करती है।
 - ["Platform Four's Midnight Train"](https://india-stories.pages.dev/platform-fours-midnight-train.html): A suspicious traveler and a delayed train create tension on a quiet December night.
 - ["प्लेटफॉर्म चार का आधी रात का राज"](https://india-stories.pages.dev/hi/platform-four-ki-aadhi-raat-ka-raaj.html): प्लेटफॉर्म चार पर एक यात्री रहस्यमयी ढंग से गायब हो जाता है।
