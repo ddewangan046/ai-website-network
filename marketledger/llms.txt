@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Understanding Dividend Yield: What It Really Tells You And What It Hides"](https://usa-discover.pages.dev/dividend-yield-really-tells-you-and-what-it-hides.html): Decodes the true meaning behind dividend yield percentages and reveals critical hidden risks every investor should know.
 - ["Dollar-Cost Averaging vs Lump Sum Investing Explained"](https://usa-discover.pages.dev/dollar-cost-averaging-vs-lump-sum-investing-explained.html): Compare DCA and lump sum strategies to determine which approach fits your investment goals and risk tolerance.
 - ["Cancelled Nvidia Orders Spark Glut in Secondhand AI Chip Market"](https://usa-discover.pages.dev/cancelled-nvidia-orders-spark-glut-secondhand-ai-chip-mark.html): Nvidia order cancellations flood the secondary market, reshaping AI infrastructure costs for US buyers
 - ["How Beginners Should Start Investing: A Practical Roadmap"](https://usa-discover.pages.dev/how-beginners-should-start-investing.html): Learn safe steps to start investing including goal-setting, emergency funds, and beginner-friendly strategies
