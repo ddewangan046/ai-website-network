@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-hourglass-keepers.html",
+   "url": "https://usa-stories.pages.dev/the-hourglass-keepers.html",
+   "title": "\"The Hourglass Keepers\"",
+   "summary": "A lighthouse keeper battles isolation and a storm that refuses to end in a remote coastal town.",
+   "image": "https://usa-stories.pages.dev/img/the-hourglass-keepers.jpg",
+   "date_published": "2026-12-27T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-keepers-shift.html",
    "url": "https://usa-stories.pages.dev/the-keepers-shift.html",
    "title": "\"The Keeper's Shift\"",
@@ -256,19 +269,6 @@
    "title": "\"The Last Ferry to Hollow Bay\"",
    "summary": "\"The ferry to Hollow Bay sank forty years ago. The ticket office still opens every night at six. A short horror story.\"",
    "image": "https://usa-stories.pages.dev/img/the-last-ferry.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "horror",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/house-at-the-end-of-the-road.html",
-   "url": "https://usa-stories.pages.dev/house-at-the-end-of-the-road.html",
-   "title": "\"The House at the End of the Road\"",
-   "summary": "\"Every night a light appears in the abandoned house at the end of the road. Tonight, someone answers it. A short horror story.\"",
-   "image": "https://usa-stories.pages.dev/img/house-at-the-end-of-the-road.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
    "language": "en",
    "tags": [
