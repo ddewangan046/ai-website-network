@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-keepers-resonance.html",
+   "url": "https://usa-stories.pages.dev/the-keepers-resonance.html",
+   "title": "\"The Keeper's Resonance\"",
+   "summary": "A lighthouse keeper hears a call from the fog that shouldn't exist. Dec 28 suspense.",
+   "image": "https://usa-stories.pages.dev/img/the-keepers-resonance.jpg",
+   "date_published": "2026-12-28T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-hourglass-keepers.html",
    "url": "https://usa-stories.pages.dev/the-hourglass-keepers.html",
    "title": "\"The Hourglass Keepers\"",
@@ -260,19 +273,6 @@
    "language": "en",
    "tags": [
     "mystery",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-last-ferry.html",
-   "url": "https://usa-stories.pages.dev/the-last-ferry.html",
-   "title": "\"The Last Ferry to Hollow Bay\"",
-   "summary": "\"The ferry to Hollow Bay sank forty years ago. The ticket office still opens every night at six. A short horror story.\"",
-   "image": "https://usa-stories.pages.dev/img/the-last-ferry.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "horror",
     "stories-comics-suspense"
    ]
   }

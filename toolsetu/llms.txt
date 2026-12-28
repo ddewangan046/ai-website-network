@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["Understanding AI Tools: A Complete Guide"](https://india-ai-tools.pages.dev/understanding-ai-tools-complete-guide.html): Explore main types of AI tools, their uses, and how Indian users can benefit from them in daily life.
+- ["AI टूल्स को समझें: एकComplete गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-ki-prksha-complete-guide.html): AI टूल्स के प्रकार, उपयोग और भारतीय उपयोगकर्ताओं के लिए लाभ जानें।
 - ["Types of AI Tools: A Complete Guide for Indian Users"](https://india-ai-tools.pages.dev/types-of-ai-tools-indian-users.html): Explore various AI tool categories from generative to analytical models. Find the right tools for your needs, budget, and skill level in the Indian context.
 - ["AI टूल्स के प्रकार: भारतीय उपयोगकर्ताओं के लिए completa गाइड"](https://india-ai-tools.pages.dev/hi/types-of-ai-tools-indian-users-hindi.html): AI टूल्स की विभिन्न श्रेणियों का पता लगाएं। अपने आवश्यकता, बजट और कौशल स्तर के अनुसार सही tools चुनें।
 - ["Types of AI Tools: A Guide for Indian Students and Innovators"](https://india-ai-tools.pages.dev/types-of-ai-tools-india-students-guide.html): Discover major AI tool categories from generative to analytical, with Indian context and platform examples.
