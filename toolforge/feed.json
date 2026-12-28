@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html",
+   "url": "https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html",
+   "title": "\"Nvidia's AI Chip Demand Squeezes Global EUV Lithography Capacity\"",
+   "summary": "Nvidia's AI chips consume 6-9% of global EUV lithography capacity, up sharply from 1% in 2023, as chipmakers race to keep pace with surging demand.",
+   "image": "https://usa-ai-tools.pages.dev/img/nvidia-ai-chips-euv-capacity-demand.jpg",
+   "date_published": "2026-12-28T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
    "id": "https://usa-ai-tools.pages.dev/frontier-ai-laptop-open-models-eleven-months.html",
    "url": "https://usa-ai-tools.pages.dev/frontier-ai-laptop-open-models-eleven-months.html",
    "title": "\"How 11 Months Closed the Gap Between Cloud and Laptop AI\"",
@@ -256,19 +269,6 @@
    "title": "\"Free Coding Assistants Worth Trying (Beyond the Paid Ones)\"",
    "summary": "\"Free and open coding assistants compared honestly — what they do well, where the limits are, and how to pick your first one.\"",
    "image": "https://usa-ai-tools.pages.dev/img/free-coding-assistants.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "ai-tools",
-    "ai-tools-github"
-   ]
-  },
-  {
-   "id": "https://usa-ai-tools.pages.dev/free-open-source-ai-tools.html",
-   "url": "https://usa-ai-tools.pages.dev/free-open-source-ai-tools.html",
-   "title": "\"5 Free Open-Source AI Tools You Can Run on an Old Laptop\"",
-   "summary": "\"Five genuinely free, open-source AI tools that run on modest hardware — transcription, local chat, photos and more, with links.\"",
-   "image": "https://usa-ai-tools.pages.dev/img/free-open-source-ai-tools.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
    "language": "en",
    "tags": [
