@@ -4,6 +4,7 @@ Original suspense stories and comic episodes, new every week.
 
 Site: https://usa-stories.pages.dev/
 
+- ["The Lighthouse Keeper's Ledger"](https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html): A coastal lighthouse keeper battles isolation and a mysterious signal on New Year's Eve.
 - ["The Keeper's Resonance"](https://usa-stories.pages.dev/the-keepers-resonance.html): A lighthouse keeper hears a call from the fog that shouldn't exist. Dec 28 suspense.
 - ["The Hourglass Keepers"](https://usa-stories.pages.dev/the-hourglass-keepers.html): A lighthouse keeper battles isolation and a storm that refuses to end in a remote coastal town.
 - ["The Keeper's Shift"](https://usa-stories.pages.dev/the-keepers-shift.html): A lighthouse keeper confronts a mysterious signal during the longest night of the year

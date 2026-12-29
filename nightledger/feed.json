@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html",
+   "url": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html",
+   "title": "\"The Lighthouse Keeper's Ledger\"",
+   "summary": "A coastal lighthouse keeper battles isolation and a mysterious signal on New Year's Eve.",
+   "image": "https://usa-stories.pages.dev/img/the-lighthouse-keepers-ledger.jpg",
+   "date_published": "2026-12-29T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-keepers-resonance.html",
    "url": "https://usa-stories.pages.dev/the-keepers-resonance.html",
    "title": "\"The Keeper's Resonance\"",
@@ -260,19 +273,6 @@
    "language": "en",
    "tags": [
     "suspense",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-last-log.html",
-   "url": "https://usa-stories.pages.dev/the-last-log.html",
-   "title": "\"The Lighthouse Keeper's Last Log — Chapter 1\"",
-   "summary": "\"A keeper signs his name in a logbook that should have been empty for forty years. A slow-burn suspense story, chapter one.\"",
-   "image": "https://usa-stories.pages.dev/img/the-last-log.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "mystery",
     "stories-comics-suspense"
    ]
   }

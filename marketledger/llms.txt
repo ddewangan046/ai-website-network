@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Understanding Market Ledger's Stock Market Explained Practical Guide"](https://usa-discover.pages.dev/market-ledger-stock-market-explained-practical-guide-dec-2.html): A practical guide breaking down stock market fundamentals for new investors in 2024
 - ["How To Read A Stock Table: A Practical Guide For New Investors"](https://usa-discover.pages.dev/how-to-read-a-stock-table.html): Learn the anatomy of a stock table to confidently track market movements.
 - ["A Practical Guide To Market Timing For New Investors"](https://usa-discover.pages.dev/practical-guide-market-timing-new-investors.html): Learn why market timing rarely works and what data-backed strategies beginners can use instead
 - ["Understanding Dividend Yield: What It Really Tells You And What It Hides"](https://usa-discover.pages.dev/dividend-yield-really-tells-you-and-what-it-hides.html): Decodes the true meaning behind dividend yield percentages and reveals critical hidden risks every investor should know.
