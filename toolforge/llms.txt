@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["PlayStation Privacy Policy Update Addresses AI Training and User Data"](https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html): Sony's updated privacy policy confirms personal data may train AI, sparking discussion on gaming privacy and model development.
 - ["Nvidia's AI Chip Demand Squeezes Global EUV Lithography Capacity"](https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html): Nvidia's AI chips consume 6-9% of global EUV lithography capacity, up sharply from 1% in 2023, as chipmakers race to keep pace with surging demand.
 - ["How 11 Months Closed the Gap Between Cloud and Laptop AI"](https://usa-ai-tools.pages.dev/frontier-ai-laptop-open-models-eleven-months.html): The gap between cloud AI and laptop-sized models has narrowed to just 11 months as open-source development accelerates.
 - ["Understanding LLM Full Form: What It Means in Modern AI"](https://usa-ai-tools.pages.dev/llm-full-form-ai-explained.html): Explore the LLM full form in AI, uncovering large language model architecture, training methods, and real-world tools on GitHub and Hugging Face.

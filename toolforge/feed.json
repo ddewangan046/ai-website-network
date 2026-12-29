@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html",
+   "url": "https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html",
+   "title": "\"PlayStation Privacy Policy Update Addresses AI Training and User Data\"",
+   "summary": "Sony's updated privacy policy confirms personal data may train AI, sparking discussion on gaming privacy and model development.",
+   "image": "https://usa-ai-tools.pages.dev/img/playstation-privacy-policy-ai-training-user-data.jpg",
+   "date_published": "2026-12-29T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
    "id": "https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html",
    "url": "https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html",
    "title": "\"Nvidia's AI Chip Demand Squeezes Global EUV Lithography Capacity\"",
@@ -256,19 +269,6 @@
    "title": "\"Ollama vs LM Studio: Running AI Models on Your Own Computer\"",
    "summary": "\"Two popular ways to run AI models locally compared honestly — command line vs friendly app, plus who each one suits best.\"",
    "image": "https://usa-ai-tools.pages.dev/img/ollama-vs-lmstudio.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "ai-tools",
-    "ai-tools-github"
-   ]
-  },
-  {
-   "id": "https://usa-ai-tools.pages.dev/free-coding-assistants.html",
-   "url": "https://usa-ai-tools.pages.dev/free-coding-assistants.html",
-   "title": "\"Free Coding Assistants Worth Trying (Beyond the Paid Ones)\"",
-   "summary": "\"Free and open coding assistants compared honestly — what they do well, where the limits are, and how to pick your first one.\"",
-   "image": "https://usa-ai-tools.pages.dev/img/free-coding-assistants.jpg",
    "date_published": "2026-12-07T09:00:00+05:30",
    "language": "en",
    "tags": [

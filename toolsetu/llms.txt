@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["आज के उपलब्ध AI टूल्स के प्रकार समझें"](https://india-ai-tools.pages.dev/hi/ai-tools-ki-prksha.html): पाठ से लेकर कोड तक, जानें उपलब्ध AI टूल्स के मुख्य प्रकार और भारतीय विद्यार्थियों के लिए उपयोगी जानकारी।
+- ["Understanding the Types of AI Tools Available Today"](https://india-ai-tools.pages.dev/understanding-types-of-ai-tools.html): Explore key categories of AI tools from text generation to coding assistants, with Indian context and student focus.
 - ["Understanding AI Tools: A Complete Guide"](https://india-ai-tools.pages.dev/understanding-ai-tools-complete-guide.html): Explore main types of AI tools, their uses, and how Indian users can benefit from them in daily life.
 - ["AI टूल्स को समझें: एकComplete गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-ki-prksha-complete-guide.html): AI टूल्स के प्रकार, उपयोग और भारतीय उपयोगकर्ताओं के लिए लाभ जानें।
 - ["Types of AI Tools: A Complete Guide for Indian Users"](https://india-ai-tools.pages.dev/types-of-ai-tools-indian-users.html): Explore various AI tool categories from generative to analytical models. Find the right tools for your needs, budget, and skill level in the Indian context.
