@@ -4,6 +4,8 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Why December 31st Matters for New Stock Market Investors"](https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html): As the year closes, learn practical habits for stock market beginners to start investing wisely in the new year.
+- ["Nvidia's AI Market Grip Loosens Amid Leadership Challenges"](https://usa-discover.pages.dev/nvidias-ai-market-grip-loosens-amid-leadership-challenges.html): Nvidia's dominance in AI hardware faces increasing pressure as CEO challenges and market shifts reshape the landscape
 - ["Understanding Market Ledger's Stock Market Explained Practical Guide"](https://usa-discover.pages.dev/market-ledger-stock-market-explained-practical-guide-dec-2.html): A practical guide breaking down stock market fundamentals for new investors in 2024
 - ["How To Read A Stock Table: A Practical Guide For New Investors"](https://usa-discover.pages.dev/how-to-read-a-stock-table.html): Learn the anatomy of a stock table to confidently track market movements.
 - ["A Practical Guide To Market Timing For New Investors"](https://usa-discover.pages.dev/practical-guide-market-timing-new-investors.html): Learn why market timing rarely works and what data-backed strategies beginners can use instead

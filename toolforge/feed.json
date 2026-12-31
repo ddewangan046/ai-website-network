@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-ai-tools.pages.dev/google-gemini-data-breach-ai-code-security-risks.html",
+   "url": "https://usa-ai-tools.pages.dev/google-gemini-data-breach-ai-code-security-risks.html",
+   "title": "\"Google Gemini Data Breach Highlights AI Code Security Risks\"",
+   "summary": "Google confirms hacker stole code from two Gemini AI models during a data breach. Security experts analyze implications for open-source AI development.",
+   "image": "https://usa-ai-tools.pages.dev/img/google-gemini-data-breach-ai-code-security-risks.jpg",
+   "date_published": "2026-12-30T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
    "id": "https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html",
    "url": "https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html",
    "title": "\"PlayStation Privacy Policy Update Addresses AI Training and User Data\"",
@@ -257,19 +270,6 @@
    "summary": "\"Run a private AI chatbot on a modest laptop with Ollama — install steps, model sizes, and honest speed expectations.\"",
    "image": "https://usa-ai-tools.pages.dev/img/local-ai-old-laptop.jpg",
    "date_published": "2026-12-08T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "ai-tools",
-    "ai-tools-github"
-   ]
-  },
-  {
-   "id": "https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html",
-   "url": "https://usa-ai-tools.pages.dev/ollama-vs-lmstudio.html",
-   "title": "\"Ollama vs LM Studio: Running AI Models on Your Own Computer\"",
-   "summary": "\"Two popular ways to run AI models locally compared honestly — command line vs friendly app, plus who each one suits best.\"",
-   "image": "https://usa-ai-tools.pages.dev/img/ollama-vs-lmstudio.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
    "language": "en",
    "tags": [
     "ai-tools",

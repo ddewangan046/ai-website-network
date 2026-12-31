@@ -4,6 +4,10 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["Types of AI Tools: A Practical Guide for Indian Innovators"](https://india-ai-tools.pages.dev/types-of-ai-tools-india-innovators.html): Discover major AI tool categories like text, image, and code tools relevant for Indian students and developers.
+- ["AI टूल्स के प्रकार: भारतीय नवोन्मेषियों के लिए गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-ke-prakar-bharat-innovators.html): भारतीय छात्रों और विकासकर्ताओं के लिए प्रासंगिक टेक्स्ट, इमेज और कोड टूल्स के प्रकार जानें।
+- ["छात्रों के लिए एआई टूल्स के प्रकार: 스마ट लर्निंग के लिए गाइड"](https://india-ai-tools.pages.dev/hi/studentke-liye-ai-tools-ke-prakar.html): परीक्षा और प्रोजेक्ट के लिए भारतीय छात्रों द्वारा इस्तेमाल किए जाने वाले चैटजीपीटी, जेमिनी और कोपिलोट जैसे एआई टूल्स के बारे में जानें।
+- ["Types of AI Tools: A Student's Guide to Smart Learning in India"](https://india-ai-tools.pages.dev/types-of-ai-tools-indian-students-1230.html): Discover different AI tools like ChatGPT, Gemini, and Copilot that Indian students can use for studies, research, and projects safely.
 - ["आज के उपलब्ध AI टूल्स के प्रकार समझें"](https://india-ai-tools.pages.dev/hi/ai-tools-ki-prksha.html): पाठ से लेकर कोड तक, जानें उपलब्ध AI टूल्स के मुख्य प्रकार और भारतीय विद्यार्थियों के लिए उपयोगी जानकारी।
 - ["Understanding the Types of AI Tools Available Today"](https://india-ai-tools.pages.dev/understanding-types-of-ai-tools.html): Explore key categories of AI tools from text generation to coding assistants, with Indian context and student focus.
 - ["Understanding AI Tools: A Complete Guide"](https://india-ai-tools.pages.dev/understanding-ai-tools-complete-guide.html): Explore main types of AI tools, their uses, and how Indian users can benefit from them in daily life.

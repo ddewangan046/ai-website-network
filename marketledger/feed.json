@@ -17,6 +17,32 @@
  ],
  "items": [
   {
+   "id": "https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html",
+   "url": "https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html",
+   "title": "\"Why December 31st Matters for New Stock Market Investors\"",
+   "summary": "As the year closes, learn practical habits for stock market beginners to start investing wisely in the new year.",
+   "image": "https://usa-discover.pages.dev/img/why-december-31st-matters-new-investors.jpg",
+   "date_published": "2026-12-31T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
+   "id": "https://usa-discover.pages.dev/nvidias-ai-market-grip-loosens-amid-leadership-challenges.html",
+   "url": "https://usa-discover.pages.dev/nvidias-ai-market-grip-loosens-amid-leadership-challenges.html",
+   "title": "\"Nvidia's AI Market Grip Loosens Amid Leadership Challenges\"",
+   "summary": "Nvidia's dominance in AI hardware faces increasing pressure as CEO challenges and market shifts reshape the landscape",
+   "image": "https://usa-discover.pages.dev/img/nvidias-ai-market-grip-loosens-amid-leadership-challenges.jpg",
+   "date_published": "2026-12-30T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
    "id": "https://usa-discover.pages.dev/market-ledger-stock-market-explained-practical-guide-dec-2.html",
    "url": "https://usa-discover.pages.dev/market-ledger-stock-market-explained-practical-guide-dec-2.html",
    "title": "\"Understanding Market Ledger's Stock Market Explained Practical Guide\"",
@@ -244,32 +270,6 @@
    "summary": "Why AI-related shifts can weigh on the broader US stock market, how index concentration hides it, and what everyday investors can check before reacting",
    "image": "https://usa-discover.pages.dev/img/ai-drag-stock-market-explained.jpg",
    "date_published": "2026-12-10T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "finance",
-    "stock-market-explained"
-   ]
-  },
-  {
-   "id": "https://usa-discover.pages.dev/dividends-explained.html",
-   "url": "https://usa-discover.pages.dev/dividends-explained.html",
-   "title": "\"Dividends Explained: Getting Paid to Hold Shares\"",
-   "summary": "\"What a dividend is, why some companies pay them and others never do, and the traps beginners should know before chasing yield.\"",
-   "image": "https://usa-discover.pages.dev/img/dividends-explained.jpg",
-   "date_published": "2026-12-08T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "finance",
-    "stock-market-explained"
-   ]
-  },
-  {
-   "id": "https://usa-discover.pages.dev/index-funds-explained.html",
-   "url": "https://usa-discover.pages.dev/index-funds-explained.html",
-   "title": "\"Index Funds Explained: Owning the Whole Market at Once\"",
-   "summary": "\"What an index fund is, why one fund can hold hundreds of companies, and the honest risks beginners should understand first.\"",
-   "image": "https://usa-discover.pages.dev/img/index-funds-explained.jpg",
-   "date_published": "2026-12-07T09:00:00+05:30",
    "language": "en",
    "tags": [
     "finance",

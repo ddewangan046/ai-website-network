@@ -17,6 +17,32 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-lead-keepers-reckoning.html",
+   "url": "https://usa-stories.pages.dev/the-lead-keepers-reckoning.html",
+   "title": "\"The Lead Keeper's Reckoning\"",
+   "summary": "On New Year's Eve, a lone lighthouse keeper confronts a mysterious signal that threatens to drown the town in darkness.",
+   "image": "https://usa-stories.pages.dev/img/the-lead-keepers-reckoning.jpg",
+   "date_published": "2026-12-31T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
+   "id": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger-two.html",
+   "url": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger-two.html",
+   "title": "\"The Lighthouse Keeper's Ledger\"",
+   "summary": "A winter night. A lone keeper. Fog rolls in, and the light begins to change.",
+   "image": "https://usa-stories.pages.dev/img/the-lighthouse-keepers-ledger-two.jpg",
+   "date_published": "2026-12-30T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html",
    "url": "https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html",
    "title": "\"The Lighthouse Keeper's Ledger\"",
@@ -244,32 +270,6 @@
    "summary": "A night-shift radio operator in rural Nebraska picks up a forecast for tomorrow, then watches the sky match every word of it.",
    "image": "https://usa-stories.pages.dev/img/the-late-shift-radio-operator-who-heard-tomorrows-weather.jpg",
    "date_published": "2026-12-10T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "suspense",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-night-train-to-bellmere.html",
-   "url": "https://usa-stories.pages.dev/the-night-train-to-bellmere.html",
-   "title": "\"The Night Train to Bellmere\"",
-   "summary": "\"One passenger boards a train that is not on any timetable, to a town that is not on any map. A short mystery story.\"",
-   "image": "https://usa-stories.pages.dev/img/the-night-train-to-bellmere.jpg",
-   "date_published": "2026-12-08T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "mystery",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-lighthouse-keepers-last-shift.html",
-   "url": "https://usa-stories.pages.dev/the-lighthouse-keepers-last-shift.html",
-   "title": "\"The Lighthouse Keeper's Last Shift\"",
-   "summary": "\"On his final night keeping the Gull Rock beacon, Elias logs a second light answering him from the fog — and keeps his own lamp burning until dawn.\"",
-   "image": "https://usa-stories.pages.dev/img/the-lighthouse-keepers-last-shift.jpg",
-   "date_published": "2026-12-08T09:00:00+05:30",
    "language": "en",
    "tags": [
     "suspense",
