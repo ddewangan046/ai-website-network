@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-stories.pages.dev/the-glass-vault.html",
+   "url": "https://usa-stories.pages.dev/the-glass-vault.html",
+   "title": "\"The Glass Vault\"",
+   "summary": "A lighthouse keeper discovers the beam has been guiding something back, not out to sea.",
+   "image": "https://usa-stories.pages.dev/img/the-glass-vault.jpg",
+   "date_published": "2027-01-01T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "suspense",
+    "stories-comics-suspense"
+   ]
+  },
+  {
    "id": "https://usa-stories.pages.dev/the-lead-keepers-reckoning.html",
    "url": "https://usa-stories.pages.dev/the-lead-keepers-reckoning.html",
    "title": "\"The Lead Keeper's Reckoning\"",
@@ -257,19 +270,6 @@
    "summary": "A ferry captain carries one last passenger across a harbor that no longer appears on any chart, and learns why the fog never lifts.",
    "image": "https://usa-stories.pages.dev/img/midnight-ferry-across-fog-harbor.jpg",
    "date_published": "2026-12-11T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "suspense",
-    "stories-comics-suspense"
-   ]
-  },
-  {
-   "id": "https://usa-stories.pages.dev/the-late-shift-radio-operator-who-heard-tomorrows-weather.html",
-   "url": "https://usa-stories.pages.dev/the-late-shift-radio-operator-who-heard-tomorrows-weather.html",
-   "title": "\"The Late-Shift Radio Operator Who Heard Tomorrow's Weather\"",
-   "summary": "A night-shift radio operator in rural Nebraska picks up a forecast for tomorrow, then watches the sky match every word of it.",
-   "image": "https://usa-stories.pages.dev/img/the-late-shift-radio-operator-who-heard-tomorrows-weather.jpg",
-   "date_published": "2026-12-10T09:00:00+05:30",
    "language": "en",
    "tags": [
     "suspense",

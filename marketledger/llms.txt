@@ -4,6 +4,7 @@ Stocks, indices and money maths explained simply — no hype, no tips.
 
 Site: https://usa-discover.pages.dev/
 
+- ["Practical Guide: How Beginners Can Start Investing in the US Stock Market"](https://usa-discover.pages.dev/beginners-guide-us-stock-market-investing.html): Learn practical steps to start investing in US stocks with confidence and avoid common beginner mistakes.
 - ["Why December 31st Matters for New Stock Market Investors"](https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html): As the year closes, learn practical habits for stock market beginners to start investing wisely in the new year.
 - ["Nvidia's AI Market Grip Loosens Amid Leadership Challenges"](https://usa-discover.pages.dev/nvidias-ai-market-grip-loosens-amid-leadership-challenges.html): Nvidia's dominance in AI hardware faces increasing pressure as CEO challenges and market shifts reshape the landscape
 - ["Understanding Market Ledger's Stock Market Explained Practical Guide"](https://usa-discover.pages.dev/market-ledger-stock-market-explained-practical-guide-dec-2.html): A practical guide breaking down stock market fundamentals for new investors in 2024

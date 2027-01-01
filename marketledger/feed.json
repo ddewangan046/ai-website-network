@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-discover.pages.dev/beginners-guide-us-stock-market-investing.html",
+   "url": "https://usa-discover.pages.dev/beginners-guide-us-stock-market-investing.html",
+   "title": "\"Practical Guide: How Beginners Can Start Investing in the US Stock Market\"",
+   "summary": "Learn practical steps to start investing in US stocks with confidence and avoid common beginner mistakes.",
+   "image": "https://usa-discover.pages.dev/img/beginners-guide-us-stock-market-investing.jpg",
+   "date_published": "2027-01-01T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "finance",
+    "stock-market-explained"
+   ]
+  },
+  {
    "id": "https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html",
    "url": "https://usa-discover.pages.dev/why-december-31st-matters-new-investors.html",
    "title": "\"Why December 31st Matters for New Stock Market Investors\"",
@@ -257,19 +270,6 @@
    "summary": "Learn which US stock market holidays fall in 2026, how closures affect trades, and where to confirm exact dates before investing.",
    "image": "https://usa-discover.pages.dev/img/stock-market-holidays-2026.jpg",
    "date_published": "2026-12-11T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "finance",
-    "stock-market-explained"
-   ]
-  },
-  {
-   "id": "https://usa-discover.pages.dev/ai-drag-stock-market-explained.html",
-   "url": "https://usa-discover.pages.dev/ai-drag-stock-market-explained.html",
-   "title": "\"The AI Drag on the Stock Market Is Worse Than It Looks\"",
-   "summary": "Why AI-related shifts can weigh on the broader US stock market, how index concentration hides it, and what everyday investors can check before reacting",
-   "image": "https://usa-discover.pages.dev/img/ai-drag-stock-market-explained.jpg",
-   "date_published": "2026-12-10T09:00:00+05:30",
    "language": "en",
    "tags": [
     "finance",

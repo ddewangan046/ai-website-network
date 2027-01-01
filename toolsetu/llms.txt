@@ -4,6 +4,8 @@
 
 Site: https://india-ai-tools.pages.dev/
 
+- ["Types of AI Tools in 2025: A Guide for Indian Learners"](https://india-ai-tools.pages.dev/types-of-ai-tools-2025-indian-guide.html): Discover 5 major categories of AI tools used in India, from chatbots to code assistants, with local context and free resources.
+- ["2025 में एआई टूल के प्रकार"](https://india-ai-tools.pages.dev/hi/types-of-ai-tools-2025-hindi.html): 2025 में इस्तेमाल होने वाले 5 प्रमुख एआई टूल के प्रकार और भारतीय छात्रों के लिए उपयोगी जानकारी।
 - ["Types of AI Tools: A Practical Guide for Indian Innovators"](https://india-ai-tools.pages.dev/types-of-ai-tools-india-innovators.html): Discover major AI tool categories like text, image, and code tools relevant for Indian students and developers.
 - ["AI टूल्स के प्रकार: भारतीय नवोन्मेषियों के लिए गाइड"](https://india-ai-tools.pages.dev/hi/ai-tools-ke-prakar-bharat-innovators.html): भारतीय छात्रों और विकासकर्ताओं के लिए प्रासंगिक टेक्स्ट, इमेज और कोड टूल्स के प्रकार जानें।
 - ["छात्रों के लिए एआई टूल्स के प्रकार: 스마ट लर्निंग के लिए गाइड"](https://india-ai-tools.pages.dev/hi/studentke-liye-ai-tools-ke-prakar.html): परीक्षा और प्रोजेक्ट के लिए भारतीय छात्रों द्वारा इस्तेमाल किए जाने वाले चैटजीपीटी, जेमिनी और कोपिलोट जैसे एआई टूल्स के बारे में जानें।

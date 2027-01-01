@@ -4,6 +4,7 @@ Original suspense stories and comic episodes, new every week.
 
 Site: https://usa-stories.pages.dev/
 
+- ["The Glass Vault"](https://usa-stories.pages.dev/the-glass-vault.html): A lighthouse keeper discovers the beam has been guiding something back, not out to sea.
 - ["The Lead Keeper's Reckoning"](https://usa-stories.pages.dev/the-lead-keepers-reckoning.html): On New Year's Eve, a lone lighthouse keeper confronts a mysterious signal that threatens to drown the town in darkness.
 - ["The Lighthouse Keeper's Ledger"](https://usa-stories.pages.dev/the-lighthouse-keepers-ledger-two.html): A winter night. A lone keeper. Fog rolls in, and the light begins to change.
 - ["The Lighthouse Keeper's Ledger"](https://usa-stories.pages.dev/the-lighthouse-keepers-ledger.html): A coastal lighthouse keeper battles isolation and a mysterious signal on New Year's Eve.
