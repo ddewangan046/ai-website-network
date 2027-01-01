@@ -4,6 +4,8 @@
 
 Site: https://india-discover.pages.dev/
 
+- ["निफ्टी 50 लाइव चार्ट पढ़ने का गाइड"](https://india-discover.pages.dev/hi/nifty-50-live-chart-hindi-gui.html): निफ्टी 50 लाइव चार्ट पढ़ें और भारतीय बाजार के लिए उपयोगी टिप्स जानें।
+- ["Nifty 50 Live Chart Reading Guide for Indian Investors"](https://india-discover.pages.dev/nifty-50-live-chart-indian-investor-guide-0101.html): Master live Nifty 50 chart reading with practical Indian market tips and NSE tools for informed trading.
 - ["निफ्टी 50 लाइव चार्ट पढ़ना: शुरुआती के लिए गाइड"](https://india-discover.pages.dev/hi/nifty-50-live-chart-reading-beginner-hindi.html): निफ्टी 50 लाइव चार्ट सीखें Indian platforms NSE और BSE का प्रयोग करके। ट्रेंड और सपोर्ट-रेसिस्टेंस समझें स्मार्ट निवेश के लिए।
 - ["Nifty 50 Live Chart Reading: A Beginner's Guide for Indian Investors"](https://india-discover.pages.dev/nifty-50-live-chart-reading-beginner-guide-india.html): Learn to read Nifty 50 live charts using Indian platforms like NSE and BSE. Understand trends, support, and resistance for smarter investing decisions.
 - ["निफ्टी 50 लाइव चार्ट कैसे पढ़ें"](https://india-discover.pages.dev/hi/nifty-50-live-chart-hindi-guide-1229.html): निफ्टी 50 लाइव चार्ट पढ़ना सीखें और NSE India से real-time data का इस्तेमाल करें।
