@@ -4,6 +4,7 @@ New AI tools, GitHub gems and open-source finds — tested, explained, free-firs
 
 Site: https://usa-ai-tools.pages.dev/
 
+- ["AI Hate Training Academies and GitHub's Response"](https://usa-ai-tools.pages.dev/sri-lankan-academy-ai-hate-training.html): How Sri Lankan AI training farms target British platforms and what developers can do
 - ["Google Gemini Data Breach Highlights AI Code Security Risks"](https://usa-ai-tools.pages.dev/google-gemini-data-breach-ai-code-security-risks.html): Google confirms hacker stole code from two Gemini AI models during a data breach. Security experts analyze implications for open-source AI development.
 - ["PlayStation Privacy Policy Update Addresses AI Training and User Data"](https://usa-ai-tools.pages.dev/playstation-privacy-policy-ai-training-user-data.html): Sony's updated privacy policy confirms personal data may train AI, sparking discussion on gaming privacy and model development.
 - ["Nvidia's AI Chip Demand Squeezes Global EUV Lithography Capacity"](https://usa-ai-tools.pages.dev/nvidia-ai-chips-euv-capacity-demand.html): Nvidia's AI chips consume 6-9% of global EUV lithography capacity, up sharply from 1% in 2023, as chipmakers race to keep pace with surging demand.

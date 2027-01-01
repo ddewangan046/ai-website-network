@@ -17,6 +17,19 @@
  ],
  "items": [
   {
+   "id": "https://usa-ai-tools.pages.dev/sri-lankan-academy-ai-hate-training.html",
+   "url": "https://usa-ai-tools.pages.dev/sri-lankan-academy-ai-hate-training.html",
+   "title": "\"AI Hate Training Academies and GitHub's Response\"",
+   "summary": "How Sri Lankan AI training farms target British platforms and what developers can do",
+   "image": "https://usa-ai-tools.pages.dev/img/sri-lankan-academy-ai-hate-training.jpg",
+   "date_published": "2027-01-01T09:00:00+05:30",
+   "language": "en",
+   "tags": [
+    "ai-tools",
+    "ai-tools-github"
+   ]
+  },
+  {
    "id": "https://usa-ai-tools.pages.dev/google-gemini-data-breach-ai-code-security-risks.html",
    "url": "https://usa-ai-tools.pages.dev/google-gemini-data-breach-ai-code-security-risks.html",
    "title": "\"Google Gemini Data Breach Highlights AI Code Security Risks\"",
@@ -257,19 +270,6 @@
    "summary": "Reported - 69 portable gas turbines at a Musk-linked AI data center in Mississippi emit 19x the permitted nitrogen dioxide rate.",
    "image": "https://usa-ai-tools.pages.dev/img/musk-ai-data-center-pollution-visible-from-space.jpg",
    "date_published": "2026-12-10T09:00:00+05:30",
-   "language": "en",
-   "tags": [
-    "ai-tools",
-    "ai-tools-github"
-   ]
-  },
-  {
-   "id": "https://usa-ai-tools.pages.dev/local-ai-old-laptop.html",
-   "url": "https://usa-ai-tools.pages.dev/local-ai-old-laptop.html",
-   "title": "\"Run a Local AI Chatbot on an Old Laptop in 15 Minutes\"",
-   "summary": "\"Run a private AI chatbot on a modest laptop with Ollama — install steps, model sizes, and honest speed expectations.\"",
-   "image": "https://usa-ai-tools.pages.dev/img/local-ai-old-laptop.jpg",
-   "date_published": "2026-12-08T09:00:00+05:30",
    "language": "en",
    "tags": [
     "ai-tools",
